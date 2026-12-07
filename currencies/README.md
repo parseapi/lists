@@ -1,7 +1,7 @@
 # Currency codes
 
-Every ISO 4217 currency with its numeric code, name, symbol, decimal digits, and the countries that use it. JSON and CSV.
+ISO 4217 currency codes, names, symbols, and decimal digits. JSON and CSV.
 
 Source: ISO 4217 reference data. Refreshed monthly.
 
-Generated from GET /currency/{code}?deep=true. Live lookups: [parseapi.com/currency](https://parseapi.com/currency).
+Generated from GET /currency/{code}. Use the [Currency API](https://parseapi.com/currency) to look up a rate for two selected currencies or convert an amount.

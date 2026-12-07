@@ -1,419 +1,419 @@
-timezone,name,abbreviation,offset,offset_minutes,dst
-Africa/Abidjan,Greenwich Mean Time,GMT,+00:00,0,false
-Africa/Accra,Greenwich Mean Time,GMT,+00:00,0,false
-Africa/Addis_Ababa,East Africa Time,EAT,+03:00,180,false
-Africa/Algiers,Central European Standard Time,CET,+01:00,60,false
-Africa/Asmera,East Africa Time,EAT,+03:00,180,false
-Africa/Bamako,Greenwich Mean Time,GMT,+00:00,0,false
-Africa/Bangui,West Africa Time,WAT,+01:00,60,false
-Africa/Banjul,Greenwich Mean Time,GMT,+00:00,0,false
-Africa/Bissau,Greenwich Mean Time,GMT,+00:00,0,false
-Africa/Blantyre,Central Africa Time,CAT,+02:00,120,false
-Africa/Brazzaville,West Africa Time,WAT,+01:00,60,false
-Africa/Bujumbura,Central Africa Time,CAT,+02:00,120,false
-Africa/Cairo,Eastern European Time,EEST,+03:00,180,true
-Africa/Casablanca,,+00,+00:00,0,false
-Africa/Ceuta,Central European Time,CEST,+02:00,120,true
-Africa/Conakry,Greenwich Mean Time,GMT,+00:00,0,false
-Africa/Dakar,Greenwich Mean Time,GMT,+00:00,0,false
-Africa/Dar_es_Salaam,East Africa Time,EAT,+03:00,180,false
-Africa/Djibouti,East Africa Time,EAT,+03:00,180,false
-Africa/Douala,West Africa Time,WAT,+01:00,60,false
-Africa/El_Aaiun,,+00,+00:00,0,false
-Africa/Freetown,Greenwich Mean Time,GMT,+00:00,0,false
-Africa/Gaborone,Central Africa Time,CAT,+02:00,120,false
-Africa/Harare,Central Africa Time,CAT,+02:00,120,false
-Africa/Johannesburg,South Africa Standard Time,SAST,+02:00,120,false
-Africa/Juba,Central Africa Time,CAT,+02:00,120,false
-Africa/Kampala,East Africa Time,EAT,+03:00,180,false
-Africa/Khartoum,Central Africa Time,CAT,+02:00,120,false
-Africa/Kigali,Central Africa Time,CAT,+02:00,120,false
-Africa/Kinshasa,West Africa Time,WAT,+01:00,60,false
-Africa/Lagos,West Africa Time,WAT,+01:00,60,false
-Africa/Libreville,West Africa Time,WAT,+01:00,60,false
-Africa/Lome,Greenwich Mean Time,GMT,+00:00,0,false
-Africa/Luanda,West Africa Time,WAT,+01:00,60,false
-Africa/Lubumbashi,Central Africa Time,CAT,+02:00,120,false
-Africa/Lusaka,Central Africa Time,CAT,+02:00,120,false
-Africa/Malabo,West Africa Time,WAT,+01:00,60,false
-Africa/Maputo,Central Africa Time,CAT,+02:00,120,false
-Africa/Maseru,South Africa Standard Time,SAST,+02:00,120,false
-Africa/Mbabane,South Africa Standard Time,SAST,+02:00,120,false
-Africa/Mogadishu,East Africa Time,EAT,+03:00,180,false
-Africa/Monrovia,Greenwich Mean Time,GMT,+00:00,0,false
-Africa/Nairobi,East Africa Time,EAT,+03:00,180,false
-Africa/Ndjamena,West Africa Time,WAT,+01:00,60,false
-Africa/Niamey,West Africa Time,WAT,+01:00,60,false
-Africa/Nouakchott,Greenwich Mean Time,GMT,+00:00,0,false
-Africa/Ouagadougou,Greenwich Mean Time,GMT,+00:00,0,false
-Africa/Porto-Novo,West Africa Time,WAT,+01:00,60,false
-Africa/Sao_Tome,Greenwich Mean Time,GMT,+00:00,0,false
-Africa/Tripoli,Eastern European Standard Time,EET,+02:00,120,false
-Africa/Tunis,Central European Standard Time,CET,+01:00,60,false
-Africa/Windhoek,Central Africa Time,CAT,+02:00,120,false
-America/Adak,,HDT,-09:00,-540,true
-America/Anchorage,Alaska Time,AKDT,-08:00,-480,true
-America/Anguilla,Atlantic Standard Time,AST,-04:00,-240,false
-America/Antigua,Atlantic Standard Time,AST,-04:00,-240,false
-America/Araguaina,Brasilia Standard Time,-03,-03:00,-180,false
-America/Argentina/La_Rioja,Argentina Standard Time,-03,-03:00,-180,false
-America/Argentina/Rio_Gallegos,Argentina Standard Time,-03,-03:00,-180,false
-America/Argentina/Salta,Argentina Standard Time,-03,-03:00,-180,false
-America/Argentina/San_Juan,Argentina Standard Time,-03,-03:00,-180,false
-America/Argentina/San_Luis,Argentina Standard Time,-03,-03:00,-180,false
-America/Argentina/Tucuman,Argentina Standard Time,-03,-03:00,-180,false
-America/Argentina/Ushuaia,Argentina Standard Time,-03,-03:00,-180,false
-America/Aruba,Atlantic Standard Time,AST,-04:00,-240,false
-America/Asuncion,Paraguay Standard Time,-03,-03:00,-180,false
-America/Bahia,Brasilia Standard Time,-03,-03:00,-180,false
-America/Bahia_Banderas,Central Standard Time,CST,-06:00,-360,false
-America/Barbados,Atlantic Standard Time,AST,-04:00,-240,false
-America/Belem,Brasilia Standard Time,-03,-03:00,-180,false
-America/Belize,Central Standard Time,CST,-06:00,-360,false
-America/Blanc-Sablon,Atlantic Standard Time,AST,-04:00,-240,false
-America/Boa_Vista,Amazon Standard Time,-04,-04:00,-240,false
-America/Bogota,Colombia Standard Time,-05,-05:00,-300,false
-America/Boise,Mountain Time,MDT,-06:00,-360,true
-America/Buenos_Aires,Argentina Standard Time,-03,-03:00,-180,false
-America/Cambridge_Bay,Mountain Time,MDT,-06:00,-360,true
-America/Campo_Grande,Amazon Standard Time,-04,-04:00,-240,false
-America/Cancun,Eastern Standard Time,EST,-05:00,-300,false
-America/Caracas,Venezuela Time,-04,-04:00,-240,false
-America/Catamarca,Argentina Standard Time,-03,-03:00,-180,false
-America/Cayenne,French Guiana Time,-03,-03:00,-180,false
-America/Cayman,Eastern Standard Time,EST,-05:00,-300,false
-America/Chicago,Central Time,CDT,-05:00,-300,true
-America/Chihuahua,Central Standard Time,CST,-06:00,-360,false
-America/Ciudad_Juarez,Mountain Time,MDT,-06:00,-360,true
-America/Coral_Harbour,Eastern Standard Time,EST,-05:00,-300,false
-America/Cordoba,Argentina Standard Time,-03,-03:00,-180,false
-America/Costa_Rica,Central Standard Time,CST,-06:00,-360,false
-America/Coyhaique,Coyhaique Time,-03,-03:00,-180,false
-America/Creston,Mountain Standard Time,MST,-07:00,-420,false
-America/Cuiaba,Amazon Standard Time,-04,-04:00,-240,false
-America/Curacao,Atlantic Standard Time,AST,-04:00,-240,false
-America/Danmarkshavn,Greenwich Mean Time,GMT,+00:00,0,false
-America/Dawson,Yukon Time,MST,-07:00,-420,false
-America/Dawson_Creek,Mountain Standard Time,MST,-07:00,-420,false
-America/Denver,Mountain Time,MDT,-06:00,-360,true
-America/Detroit,Eastern Time,EDT,-04:00,-240,true
-America/Dominica,Atlantic Standard Time,AST,-04:00,-240,false
-America/Edmonton,Mountain Time,MDT,-06:00,-360,true
-America/Eirunepe,Acre Standard Time,-05,-05:00,-300,false
-America/El_Salvador,Central Standard Time,CST,-06:00,-360,false
-America/Fort_Nelson,Mountain Standard Time,MST,-07:00,-420,false
-America/Fortaleza,Brasilia Standard Time,-03,-03:00,-180,false
-America/Glace_Bay,Atlantic Time,ADT,-03:00,-180,true
-America/Godthab,Greenland Time,-01,-01:00,-60,true
-America/Goose_Bay,Atlantic Time,ADT,-03:00,-180,true
-America/Grand_Turk,Eastern Time,EDT,-04:00,-240,true
-America/Grenada,Atlantic Standard Time,AST,-04:00,-240,false
-America/Guadeloupe,Atlantic Standard Time,AST,-04:00,-240,false
-America/Guatemala,Central Standard Time,CST,-06:00,-360,false
-America/Guayaquil,Ecuador Time,-05,-05:00,-300,false
-America/Guyana,Guyana Time,-04,-04:00,-240,false
-America/Halifax,Atlantic Time,ADT,-03:00,-180,true
-America/Havana,Cuba Time,CDT,-04:00,-240,true
-America/Hermosillo,Mexican Pacific Standard Time,MST,-07:00,-420,false
-America/Indiana/Knox,Central Time,CDT,-05:00,-300,true
-America/Indiana/Marengo,Eastern Time,EDT,-04:00,-240,true
-America/Indiana/Petersburg,Eastern Time,EDT,-04:00,-240,true
-America/Indiana/Tell_City,Central Time,CDT,-05:00,-300,true
-America/Indiana/Vevay,Eastern Time,EDT,-04:00,-240,true
-America/Indiana/Vincennes,Eastern Time,EDT,-04:00,-240,true
-America/Indiana/Winamac,Eastern Time,EDT,-04:00,-240,true
-America/Indianapolis,Eastern Time,EDT,-04:00,-240,true
-America/Inuvik,Mountain Time,MDT,-06:00,-360,true
-America/Iqaluit,Eastern Time,EDT,-04:00,-240,true
-America/Jamaica,Eastern Standard Time,EST,-05:00,-300,false
-America/Jujuy,Argentina Standard Time,-03,-03:00,-180,false
-America/Juneau,Alaska Time,AKDT,-08:00,-480,true
-America/Kentucky/Monticello,Eastern Time,EDT,-04:00,-240,true
-America/Kralendijk,Atlantic Standard Time,AST,-04:00,-240,false
-America/La_Paz,Bolivia Time,-04,-04:00,-240,false
-America/Lima,Peru Standard Time,-05,-05:00,-300,false
-America/Los_Angeles,Pacific Time,PDT,-07:00,-420,true
-America/Louisville,Eastern Time,EDT,-04:00,-240,true
-America/Lower_Princes,Atlantic Standard Time,AST,-04:00,-240,false
-America/Maceio,Brasilia Standard Time,-03,-03:00,-180,false
-America/Managua,Central Standard Time,CST,-06:00,-360,false
-America/Manaus,Amazon Standard Time,-04,-04:00,-240,false
-America/Marigot,Atlantic Standard Time,AST,-04:00,-240,false
-America/Martinique,Atlantic Standard Time,AST,-04:00,-240,false
-America/Matamoros,Central Time,CDT,-05:00,-300,true
-America/Mazatlan,Mexican Pacific Standard Time,MST,-07:00,-420,false
-America/Mendoza,Argentina Standard Time,-03,-03:00,-180,false
-America/Menominee,Central Time,CDT,-05:00,-300,true
-America/Merida,Central Standard Time,CST,-06:00,-360,false
-America/Metlakatla,Alaska Time,AKDT,-08:00,-480,true
-America/Mexico_City,Central Standard Time,CST,-06:00,-360,false
-America/Miquelon,St. Pierre & Miquelon Time,-02,-02:00,-120,true
-America/Moncton,Atlantic Time,ADT,-03:00,-180,true
-America/Monterrey,Central Standard Time,CST,-06:00,-360,false
-America/Montevideo,Uruguay Standard Time,-03,-03:00,-180,false
-America/Montserrat,Atlantic Standard Time,AST,-04:00,-240,false
-America/Nassau,Eastern Time,EDT,-04:00,-240,true
-America/New_York,Eastern Time,EDT,-04:00,-240,true
-America/Nome,Alaska Time,AKDT,-08:00,-480,true
-America/Noronha,Fernando de Noronha Standard Time,-02,-02:00,-120,false
-America/North_Dakota/Beulah,Central Time,CDT,-05:00,-300,true
-America/North_Dakota/Center,Central Time,CDT,-05:00,-300,true
-America/North_Dakota/New_Salem,Central Time,CDT,-05:00,-300,true
-America/Ojinaga,Central Time,CDT,-05:00,-300,true
-America/Panama,Eastern Standard Time,EST,-05:00,-300,false
-America/Paramaribo,Suriname Time,-03,-03:00,-180,false
-America/Phoenix,Mountain Standard Time,MST,-07:00,-420,false
-America/Port_of_Spain,Atlantic Standard Time,AST,-04:00,-240,false
-America/Port-au-Prince,Eastern Time,EDT,-04:00,-240,true
-America/Porto_Velho,Amazon Standard Time,-04,-04:00,-240,false
-America/Puerto_Rico,Atlantic Standard Time,AST,-04:00,-240,false
-America/Punta_Arenas,Punta Arenas Time,-03,-03:00,-180,false
-America/Rankin_Inlet,Central Time,CDT,-05:00,-300,true
-America/Recife,Brasilia Standard Time,-03,-03:00,-180,false
-America/Regina,Central Standard Time,CST,-06:00,-360,false
-America/Resolute,Central Time,CDT,-05:00,-300,true
-America/Rio_Branco,Acre Standard Time,-05,-05:00,-300,false
-America/Santarem,Brasilia Standard Time,-03,-03:00,-180,false
-America/Santiago,Chile Time,-03,-03:00,-180,true
-America/Santo_Domingo,Atlantic Standard Time,AST,-04:00,-240,false
-America/Sao_Paulo,Brasilia Standard Time,-03,-03:00,-180,false
-America/Scoresbysund,Greenland Time,-01,-01:00,-60,true
-America/Sitka,Alaska Time,AKDT,-08:00,-480,true
-America/St_Barthelemy,Atlantic Standard Time,AST,-04:00,-240,false
-America/St_Johns,Newfoundland Time,NDT,-02:30,-150,true
-America/St_Kitts,Atlantic Standard Time,AST,-04:00,-240,false
-America/St_Lucia,Atlantic Standard Time,AST,-04:00,-240,false
-America/St_Thomas,Atlantic Standard Time,AST,-04:00,-240,false
-America/St_Vincent,Atlantic Standard Time,AST,-04:00,-240,false
-America/Swift_Current,Central Standard Time,CST,-06:00,-360,false
-America/Tegucigalpa,Central Standard Time,CST,-06:00,-360,false
-America/Thule,Atlantic Time,ADT,-03:00,-180,true
-America/Tijuana,Pacific Time,PDT,-07:00,-420,true
-America/Toronto,Eastern Time,EDT,-04:00,-240,true
-America/Tortola,Atlantic Standard Time,AST,-04:00,-240,false
-America/Vancouver,Pacific Time,PDT,-07:00,-420,true
-America/Whitehorse,Yukon Time,MST,-07:00,-420,false
-America/Winnipeg,Central Time,CDT,-05:00,-300,true
-America/Yakutat,Alaska Time,AKDT,-08:00,-480,true
-Antarctica/Casey,Australian Western Standard Time,+08,+08:00,480,false
-Antarctica/Davis,Davis Time,+07,+07:00,420,false
-Antarctica/DumontDUrville,Dumont d’Urville Time,+10,+10:00,600,false
-Antarctica/Macquarie,Australian Eastern Time,AEDT,+11:00,660,true
-Antarctica/Mawson,Mawson Time,+05,+05:00,300,false
-Antarctica/McMurdo,New Zealand Time,NZDT,+13:00,780,true
-Antarctica/Palmer,Palmer Land Time,-03,-03:00,-180,false
-Antarctica/Rothera,Rothera Time,-03,-03:00,-180,false
-Antarctica/Syowa,Syowa Time,+03,+03:00,180,false
-Antarctica/Troll,Troll Station Time,+02,+02:00,120,true
-Antarctica/Vostok,Vostok Time,+05,+05:00,300,false
-Arctic/Longyearbyen,Central European Time,CEST,+02:00,120,true
-Asia/Aden,Arabian Standard Time,+03,+03:00,180,false
-Asia/Almaty,Kazakhstan Time,+05,+05:00,300,false
-Asia/Amman,Jordan Time,+03,+03:00,180,false
-Asia/Anadyr,Kamchatka Standard Time,+12,+12:00,720,false
-Asia/Aqtau,Kazakhstan Time,+05,+05:00,300,false
-Asia/Aqtobe,Kazakhstan Time,+05,+05:00,300,false
-Asia/Ashgabat,Turkmenistan Standard Time,+05,+05:00,300,false
-Asia/Atyrau,Kazakhstan Time,+05,+05:00,300,false
-Asia/Baghdad,Arabian Standard Time,+03,+03:00,180,false
-Asia/Bahrain,Arabian Standard Time,+03,+03:00,180,false
-Asia/Baku,Azerbaijan Standard Time,+04,+04:00,240,false
-Asia/Bangkok,Indochina Time,+07,+07:00,420,false
-Asia/Barnaul,Krasnoyarsk Standard Time,+07,+07:00,420,false
-Asia/Beirut,Eastern European Time,EEST,+03:00,180,true
-Asia/Bishkek,Kyrgyzstan Time,+06,+06:00,360,false
-Asia/Brunei,Brunei Time,+08,+08:00,480,false
-Asia/Calcutta,India Standard Time,IST,+05:30,330,false
-Asia/Chita,Yakutsk Standard Time,+09,+09:00,540,false
-Asia/Colombo,India Standard Time,+0530,+05:30,330,false
-Asia/Damascus,Syria Time,+03,+03:00,180,false
-Asia/Dhaka,Bangladesh Standard Time,+06,+06:00,360,false
-Asia/Dili,Timor-Leste Time,+09,+09:00,540,false
-Asia/Dubai,Gulf Standard Time,+04,+04:00,240,false
-Asia/Dushanbe,Tajikistan Time,+05,+05:00,300,false
-Asia/Famagusta,Eastern European Time,EEST,+03:00,180,true
-Asia/Gaza,Eastern European Time,EEST,+03:00,180,true
-Asia/Hebron,Eastern European Time,EEST,+03:00,180,true
-Asia/Hong_Kong,Hong Kong Standard Time,HKT,+08:00,480,false
-Asia/Hovd,Khovd Standard Time,+07,+07:00,420,false
-Asia/Irkutsk,Irkutsk Standard Time,+08,+08:00,480,false
-Asia/Jakarta,Western Indonesia Time,WIB,+07:00,420,false
-Asia/Jayapura,Eastern Indonesia Time,WIT,+09:00,540,false
-Asia/Jerusalem,Israel Time,IDT,+03:00,180,true
-Asia/Kabul,Afghanistan Time,+0430,+04:30,270,false
-Asia/Kamchatka,Kamchatka Standard Time,+12,+12:00,720,false
-Asia/Karachi,Pakistan Standard Time,PKT,+05:00,300,false
-Asia/Katmandu,Nepal Time,+0545,+05:45,345,false
-Asia/Khandyga,Yakutsk Standard Time,+09,+09:00,540,false
-Asia/Krasnoyarsk,Krasnoyarsk Standard Time,+07,+07:00,420,false
-Asia/Kuala_Lumpur,Malaysia Time,+08,+08:00,480,false
-Asia/Kuching,Malaysia Time,+08,+08:00,480,false
-Asia/Kuwait,Arabian Standard Time,+03,+03:00,180,false
-Asia/Macau,China Standard Time,CST,+08:00,480,false
-Asia/Magadan,Magadan Standard Time,+11,+11:00,660,false
-Asia/Makassar,Central Indonesia Time,WITA,+08:00,480,false
-Asia/Manila,Philippine Standard Time,PST,+08:00,480,false
-Asia/Muscat,Gulf Standard Time,+04,+04:00,240,false
-Asia/Nicosia,Eastern European Time,EEST,+03:00,180,true
-Asia/Novokuznetsk,Krasnoyarsk Standard Time,+07,+07:00,420,false
-Asia/Novosibirsk,Krasnoyarsk Standard Time,+07,+07:00,420,false
-Asia/Omsk,Omsk Standard Time,+06,+06:00,360,false
-Asia/Oral,Kazakhstan Time,+05,+05:00,300,false
-Asia/Phnom_Penh,Indochina Time,+07,+07:00,420,false
-Asia/Pontianak,Western Indonesia Time,WIB,+07:00,420,false
-Asia/Pyongyang,Korean Standard Time,KST,+09:00,540,false
-Asia/Qatar,Arabian Standard Time,+03,+03:00,180,false
-Asia/Qostanay,Kazakhstan Time,+05,+05:00,300,false
-Asia/Qyzylorda,Kazakhstan Time,+05,+05:00,300,false
-Asia/Rangoon,Myanmar Time,+0630,+06:30,390,false
-Asia/Riyadh,Arabian Standard Time,+03,+03:00,180,false
-Asia/Saigon,Indochina Time,+07,+07:00,420,false
-Asia/Sakhalin,Magadan Standard Time,+11,+11:00,660,false
-Asia/Samarkand,Uzbekistan Standard Time,+05,+05:00,300,false
-Asia/Seoul,Korean Standard Time,KST,+09:00,540,false
-Asia/Shanghai,China Standard Time,CST,+08:00,480,false
-Asia/Singapore,Singapore Standard Time,+08,+08:00,480,false
-Asia/Srednekolymsk,Magadan Standard Time,+11,+11:00,660,false
-Asia/Taipei,Taiwan Standard Time,CST,+08:00,480,false
-Asia/Tashkent,Uzbekistan Standard Time,+05,+05:00,300,false
-Asia/Tbilisi,Georgia Standard Time,+04,+04:00,240,false
-Asia/Tehran,Iran Standard Time,+0330,+03:30,210,false
-Asia/Thimphu,Bhutan Time,+06,+06:00,360,false
-Asia/Tokyo,Japan Standard Time,JST,+09:00,540,false
-Asia/Tomsk,Krasnoyarsk Standard Time,+07,+07:00,420,false
-Asia/Ulaanbaatar,Ulaanbaatar Standard Time,+08,+08:00,480,false
-Asia/Urumqi,Ürümqi Time,+06,+06:00,360,false
-Asia/Ust-Nera,Vladivostok Standard Time,+10,+10:00,600,false
-Asia/Vientiane,Indochina Time,+07,+07:00,420,false
-Asia/Vladivostok,Vladivostok Standard Time,+10,+10:00,600,false
-Asia/Yakutsk,Yakutsk Standard Time,+09,+09:00,540,false
-Asia/Yekaterinburg,Yekaterinburg Standard Time,+05,+05:00,300,false
-Asia/Yerevan,Armenia Standard Time,+04,+04:00,240,false
-Atlantic/Azores,Azores Time,+00,+00:00,0,true
-Atlantic/Bermuda,Atlantic Time,ADT,-03:00,-180,true
-Atlantic/Canary,Western European Time,WEST,+01:00,60,true
-Atlantic/Cape_Verde,Cape Verde Standard Time,-01,-01:00,-60,false
-Atlantic/Faeroe,Western European Time,WEST,+01:00,60,true
-Atlantic/Madeira,Western European Time,WEST,+01:00,60,true
-Atlantic/Reykjavik,Greenwich Mean Time,GMT,+00:00,0,false
-Atlantic/South_Georgia,South Georgia Time,-02,-02:00,-120,false
-Atlantic/St_Helena,Greenwich Mean Time,GMT,+00:00,0,false
-Atlantic/Stanley,Falkland Islands Standard Time,-03,-03:00,-180,false
-Australia/Adelaide,Australian Central Time,ACDT,+10:30,630,true
-Australia/Brisbane,Australian Eastern Standard Time,AEST,+10:00,600,false
-Australia/Broken_Hill,Australian Central Time,ACDT,+10:30,630,true
-Australia/Darwin,Australian Central Standard Time,ACST,+09:30,570,false
-Australia/Eucla,Australian Central Western Standard Time,+0845,+08:45,525,false
-Australia/Hobart,Australian Eastern Time,AEDT,+11:00,660,true
-Australia/Lindeman,Australian Eastern Standard Time,AEST,+10:00,600,false
-Australia/Lord_Howe,Lord Howe Time,+11,+11:00,660,true
-Australia/Melbourne,Australian Eastern Time,AEDT,+11:00,660,true
-Australia/Perth,Australian Western Standard Time,AWST,+08:00,480,false
-Australia/Sydney,Australian Eastern Time,AEDT,+11:00,660,true
-Europe/Amsterdam,Central European Time,CEST,+02:00,120,true
-Europe/Andorra,Central European Time,CEST,+02:00,120,true
-Europe/Astrakhan,Samara Standard Time,+04,+04:00,240,false
-Europe/Athens,Eastern European Time,EEST,+03:00,180,true
-Europe/Belgrade,Central European Time,CEST,+02:00,120,true
-Europe/Berlin,Central European Time,CEST,+02:00,120,true
-Europe/Bratislava,Central European Time,CEST,+02:00,120,true
-Europe/Brussels,Central European Time,CEST,+02:00,120,true
-Europe/Bucharest,Eastern European Time,EEST,+03:00,180,true
-Europe/Budapest,Central European Time,CEST,+02:00,120,true
-Europe/Busingen,Central European Time,CEST,+02:00,120,true
-Europe/Chisinau,Eastern European Time,EEST,+03:00,180,true
-Europe/Copenhagen,Central European Time,CEST,+02:00,120,true
-Europe/Dublin,Ireland Time,IST,+01:00,60,false
-Europe/Gibraltar,Central European Time,CEST,+02:00,120,true
-Europe/Guernsey,Guernsey Time,BST,+01:00,60,true
-Europe/Helsinki,Eastern European Time,EEST,+03:00,180,true
-Europe/Isle_of_Man,Isle of Man Time,BST,+01:00,60,true
-Europe/Istanbul,Türkiye Standard Time,+03,+03:00,180,false
-Europe/Jersey,Jersey Time,BST,+01:00,60,true
-Europe/Kaliningrad,Eastern European Standard Time,EET,+02:00,120,false
-Europe/Kiev,Eastern European Time,EEST,+03:00,180,true
-Europe/Kirov,Moscow Standard Time,MSK,+03:00,180,false
-Europe/Lisbon,Western European Time,WEST,+01:00,60,true
-Europe/Ljubljana,Central European Time,CEST,+02:00,120,true
-Europe/London,United Kingdom Time,BST,+01:00,60,true
-Europe/Luxembourg,Central European Time,CEST,+02:00,120,true
-Europe/Madrid,Central European Time,CEST,+02:00,120,true
-Europe/Malta,Central European Time,CEST,+02:00,120,true
-Europe/Mariehamn,Eastern European Time,EEST,+03:00,180,true
-Europe/Minsk,Moscow Standard Time,+03,+03:00,180,false
-Europe/Monaco,Central European Time,CEST,+02:00,120,true
-Europe/Moscow,Moscow Standard Time,MSK,+03:00,180,false
-Europe/Oslo,Central European Time,CEST,+02:00,120,true
-Europe/Paris,Central European Time,CEST,+02:00,120,true
-Europe/Podgorica,Central European Time,CEST,+02:00,120,true
-Europe/Prague,Central European Time,CEST,+02:00,120,true
-Europe/Riga,Eastern European Time,EEST,+03:00,180,true
-Europe/Rome,Central European Time,CEST,+02:00,120,true
-Europe/Samara,Samara Standard Time,+04,+04:00,240,false
-Europe/San_Marino,Central European Time,CEST,+02:00,120,true
-Europe/Sarajevo,Central European Time,CEST,+02:00,120,true
-Europe/Saratov,Samara Standard Time,+04,+04:00,240,false
-Europe/Simferopol,Moscow Standard Time,MSK,+03:00,180,false
-Europe/Skopje,Central European Time,CEST,+02:00,120,true
-Europe/Sofia,Eastern European Time,EEST,+03:00,180,true
-Europe/Stockholm,Central European Time,CEST,+02:00,120,true
-Europe/Tallinn,Eastern European Time,EEST,+03:00,180,true
-Europe/Tirane,Central European Time,CEST,+02:00,120,true
-Europe/Ulyanovsk,Samara Standard Time,+04,+04:00,240,false
-Europe/Vaduz,Central European Time,CEST,+02:00,120,true
-Europe/Vatican,Central European Time,CEST,+02:00,120,true
-Europe/Vienna,Central European Time,CEST,+02:00,120,true
-Europe/Vilnius,Eastern European Time,EEST,+03:00,180,true
-Europe/Volgograd,Moscow Standard Time,MSK,+03:00,180,false
-Europe/Warsaw,Central European Time,CEST,+02:00,120,true
-Europe/Zagreb,Central European Time,CEST,+02:00,120,true
-Europe/Zurich,Central European Time,CEST,+02:00,120,true
-Indian/Antananarivo,East Africa Time,EAT,+03:00,180,false
-Indian/Chagos,Indian Ocean Time,+06,+06:00,360,false
-Indian/Christmas,Christmas Island Time,+07,+07:00,420,false
-Indian/Cocos,Cocos Islands Time,+0630,+06:30,390,false
-Indian/Comoro,East Africa Time,EAT,+03:00,180,false
-Indian/Kerguelen,French Southern & Antarctic Time,+05,+05:00,300,false
-Indian/Mahe,Seychelles Time,+04,+04:00,240,false
-Indian/Maldives,Maldives Time,+05,+05:00,300,false
-Indian/Mauritius,Mauritius Standard Time,+04,+04:00,240,false
-Indian/Mayotte,East Africa Time,EAT,+03:00,180,false
-Indian/Reunion,Réunion Time,+04,+04:00,240,false
-Pacific/Apia,Samoa Standard Time,+13,+13:00,780,false
-Pacific/Auckland,New Zealand Time,NZDT,+13:00,780,true
-Pacific/Bougainville,Bougainville Time,+11,+11:00,660,false
-Pacific/Chatham,Chatham Time,+1345,+13:45,825,true
-Pacific/Easter,Easter Island Time,-05,-05:00,-300,true
-Pacific/Efate,Vanuatu Standard Time,+11,+11:00,660,false
-Pacific/Enderbury,Phoenix Islands Time,+13,+13:00,780,false
-Pacific/Fakaofo,Tokelau Time,+13,+13:00,780,false
-Pacific/Fiji,Fiji Standard Time,+12,+12:00,720,false
-Pacific/Funafuti,Tuvalu Time,+12,+12:00,720,false
-Pacific/Galapagos,Galapagos Time,-06,-06:00,-360,false
-Pacific/Gambier,Gambier Time,-09,-09:00,-540,false
-Pacific/Guadalcanal,Solomon Islands Time,+11,+11:00,660,false
-Pacific/Guam,Chamorro Standard Time,ChST,+10:00,600,false
-Pacific/Honolulu,Hawaii-Aleutian Standard Time,HST,-10:00,-600,false
-Pacific/Kiritimati,Line Islands Time,+14,+14:00,840,false
-Pacific/Kosrae,Kosrae Time,+11,+11:00,660,false
-Pacific/Kwajalein,Marshall Islands Time,+12,+12:00,720,false
-Pacific/Majuro,Marshall Islands Time,+12,+12:00,720,false
-Pacific/Marquesas,Marquesas Time,-0930,-09:30,-570,false
-Pacific/Midway,American Samoa Standard Time,SST,-11:00,-660,false
-Pacific/Nauru,Nauru Time,+12,+12:00,720,false
-Pacific/Niue,Niue Time,-11,-11:00,-660,false
-Pacific/Norfolk,Norfolk Island Time,+12,+12:00,720,true
-Pacific/Noumea,New Caledonia Standard Time,+11,+11:00,660,false
-Pacific/Pago_Pago,American Samoa Standard Time,SST,-11:00,-660,false
-Pacific/Palau,Palau Time,+09,+09:00,540,false
-Pacific/Pitcairn,Pitcairn Time,-08,-08:00,-480,false
-Pacific/Ponape,Pohnpei Time,+11,+11:00,660,false
-Pacific/Port_Moresby,Papua New Guinea Time,+10,+10:00,600,false
-Pacific/Rarotonga,Cook Islands Standard Time,-10,-10:00,-600,false
-Pacific/Saipan,Chamorro Standard Time,ChST,+10:00,600,false
-Pacific/Tahiti,Tahiti Time,-10,-10:00,-600,false
-Pacific/Tarawa,Gilbert Islands Time,+12,+12:00,720,false
-Pacific/Tongatapu,Tonga Standard Time,+13,+13:00,780,false
-Pacific/Truk,Chuuk Time,+10,+10:00,600,false
-Pacific/Wake,Wake Island Time,+12,+12:00,720,false
-Pacific/Wallis,Wallis & Futuna Time,+12,+12:00,720,false
+timezone,name
+Africa/Abidjan,Greenwich Mean Time
+Africa/Accra,Greenwich Mean Time
+Africa/Addis_Ababa,East Africa Time
+Africa/Algiers,Central European Standard Time
+Africa/Asmera,East Africa Time
+Africa/Bamako,Greenwich Mean Time
+Africa/Bangui,West Africa Time
+Africa/Banjul,Greenwich Mean Time
+Africa/Bissau,Greenwich Mean Time
+Africa/Blantyre,Central Africa Time
+Africa/Brazzaville,West Africa Time
+Africa/Bujumbura,Central Africa Time
+Africa/Cairo,Eastern European Time
+Africa/Casablanca,
+Africa/Ceuta,Central European Time
+Africa/Conakry,Greenwich Mean Time
+Africa/Dakar,Greenwich Mean Time
+Africa/Dar_es_Salaam,East Africa Time
+Africa/Djibouti,East Africa Time
+Africa/Douala,West Africa Time
+Africa/El_Aaiun,
+Africa/Freetown,Greenwich Mean Time
+Africa/Gaborone,Central Africa Time
+Africa/Harare,Central Africa Time
+Africa/Johannesburg,South Africa Standard Time
+Africa/Juba,Central Africa Time
+Africa/Kampala,East Africa Time
+Africa/Khartoum,Central Africa Time
+Africa/Kigali,Central Africa Time
+Africa/Kinshasa,West Africa Time
+Africa/Lagos,West Africa Time
+Africa/Libreville,West Africa Time
+Africa/Lome,Greenwich Mean Time
+Africa/Luanda,West Africa Time
+Africa/Lubumbashi,Central Africa Time
+Africa/Lusaka,Central Africa Time
+Africa/Malabo,West Africa Time
+Africa/Maputo,Central Africa Time
+Africa/Maseru,South Africa Standard Time
+Africa/Mbabane,South Africa Standard Time
+Africa/Mogadishu,East Africa Time
+Africa/Monrovia,Greenwich Mean Time
+Africa/Nairobi,East Africa Time
+Africa/Ndjamena,West Africa Time
+Africa/Niamey,West Africa Time
+Africa/Nouakchott,Greenwich Mean Time
+Africa/Ouagadougou,Greenwich Mean Time
+Africa/Porto-Novo,West Africa Time
+Africa/Sao_Tome,Greenwich Mean Time
+Africa/Tripoli,Eastern European Standard Time
+Africa/Tunis,Central European Standard Time
+Africa/Windhoek,Central Africa Time
+America/Adak,
+America/Anchorage,Alaska Time
+America/Anguilla,Atlantic Standard Time
+America/Antigua,Atlantic Standard Time
+America/Araguaina,Brasilia Standard Time
+America/Argentina/La_Rioja,Argentina Standard Time
+America/Argentina/Rio_Gallegos,Argentina Standard Time
+America/Argentina/Salta,Argentina Standard Time
+America/Argentina/San_Juan,Argentina Standard Time
+America/Argentina/San_Luis,Argentina Standard Time
+America/Argentina/Tucuman,Argentina Standard Time
+America/Argentina/Ushuaia,Argentina Standard Time
+America/Aruba,Atlantic Standard Time
+America/Asuncion,Paraguay Standard Time
+America/Bahia,Brasilia Standard Time
+America/Bahia_Banderas,Central Standard Time
+America/Barbados,Atlantic Standard Time
+America/Belem,Brasilia Standard Time
+America/Belize,Central Standard Time
+America/Blanc-Sablon,Atlantic Standard Time
+America/Boa_Vista,Amazon Standard Time
+America/Bogota,Colombia Standard Time
+America/Boise,Mountain Time
+America/Buenos_Aires,Argentina Standard Time
+America/Cambridge_Bay,Mountain Time
+America/Campo_Grande,Amazon Standard Time
+America/Cancun,Eastern Standard Time
+America/Caracas,Venezuela Time
+America/Catamarca,Argentina Standard Time
+America/Cayenne,French Guiana Time
+America/Cayman,Eastern Standard Time
+America/Chicago,Central Time
+America/Chihuahua,Central Standard Time
+America/Ciudad_Juarez,Mountain Time
+America/Coral_Harbour,Eastern Standard Time
+America/Cordoba,Argentina Standard Time
+America/Costa_Rica,Central Standard Time
+America/Coyhaique,Coyhaique Time
+America/Creston,Mountain Standard Time
+America/Cuiaba,Amazon Standard Time
+America/Curacao,Atlantic Standard Time
+America/Danmarkshavn,Greenwich Mean Time
+America/Dawson,Yukon Time
+America/Dawson_Creek,Mountain Standard Time
+America/Denver,Mountain Time
+America/Detroit,Eastern Time
+America/Dominica,Atlantic Standard Time
+America/Edmonton,Mountain Time
+America/Eirunepe,Acre Standard Time
+America/El_Salvador,Central Standard Time
+America/Fort_Nelson,Mountain Standard Time
+America/Fortaleza,Brasilia Standard Time
+America/Glace_Bay,Atlantic Time
+America/Godthab,Greenland Time
+America/Goose_Bay,Atlantic Time
+America/Grand_Turk,Eastern Time
+America/Grenada,Atlantic Standard Time
+America/Guadeloupe,Atlantic Standard Time
+America/Guatemala,Central Standard Time
+America/Guayaquil,Ecuador Time
+America/Guyana,Guyana Time
+America/Halifax,Atlantic Time
+America/Havana,Cuba Time
+America/Hermosillo,Mexican Pacific Standard Time
+America/Indiana/Knox,Central Time
+America/Indiana/Marengo,Eastern Time
+America/Indiana/Petersburg,Eastern Time
+America/Indiana/Tell_City,Central Time
+America/Indiana/Vevay,Eastern Time
+America/Indiana/Vincennes,Eastern Time
+America/Indiana/Winamac,Eastern Time
+America/Indianapolis,Eastern Time
+America/Inuvik,Mountain Time
+America/Iqaluit,Eastern Time
+America/Jamaica,Eastern Standard Time
+America/Jujuy,Argentina Standard Time
+America/Juneau,Alaska Time
+America/Kentucky/Monticello,Eastern Time
+America/Kralendijk,Atlantic Standard Time
+America/La_Paz,Bolivia Time
+America/Lima,Peru Standard Time
+America/Los_Angeles,Pacific Time
+America/Louisville,Eastern Time
+America/Lower_Princes,Atlantic Standard Time
+America/Maceio,Brasilia Standard Time
+America/Managua,Central Standard Time
+America/Manaus,Amazon Standard Time
+America/Marigot,Atlantic Standard Time
+America/Martinique,Atlantic Standard Time
+America/Matamoros,Central Time
+America/Mazatlan,Mexican Pacific Standard Time
+America/Mendoza,Argentina Standard Time
+America/Menominee,Central Time
+America/Merida,Central Standard Time
+America/Metlakatla,Alaska Time
+America/Mexico_City,Central Standard Time
+America/Miquelon,St. Pierre & Miquelon Time
+America/Moncton,Atlantic Time
+America/Monterrey,Central Standard Time
+America/Montevideo,Uruguay Standard Time
+America/Montserrat,Atlantic Standard Time
+America/Nassau,Eastern Time
+America/New_York,Eastern Time
+America/Nome,Alaska Time
+America/Noronha,Fernando de Noronha Standard Time
+America/North_Dakota/Beulah,Central Time
+America/North_Dakota/Center,Central Time
+America/North_Dakota/New_Salem,Central Time
+America/Ojinaga,Central Time
+America/Panama,Eastern Standard Time
+America/Paramaribo,Suriname Time
+America/Phoenix,Mountain Standard Time
+America/Port_of_Spain,Atlantic Standard Time
+America/Port-au-Prince,Eastern Time
+America/Porto_Velho,Amazon Standard Time
+America/Puerto_Rico,Atlantic Standard Time
+America/Punta_Arenas,Punta Arenas Time
+America/Rankin_Inlet,Central Time
+America/Recife,Brasilia Standard Time
+America/Regina,Central Standard Time
+America/Resolute,Central Time
+America/Rio_Branco,Acre Standard Time
+America/Santarem,Brasilia Standard Time
+America/Santiago,Chile Time
+America/Santo_Domingo,Atlantic Standard Time
+America/Sao_Paulo,Brasilia Standard Time
+America/Scoresbysund,Greenland Time
+America/Sitka,Alaska Time
+America/St_Barthelemy,Atlantic Standard Time
+America/St_Johns,Newfoundland Time
+America/St_Kitts,Atlantic Standard Time
+America/St_Lucia,Atlantic Standard Time
+America/St_Thomas,Atlantic Standard Time
+America/St_Vincent,Atlantic Standard Time
+America/Swift_Current,Central Standard Time
+America/Tegucigalpa,Central Standard Time
+America/Thule,Atlantic Time
+America/Tijuana,Pacific Time
+America/Toronto,Eastern Time
+America/Tortola,Atlantic Standard Time
+America/Vancouver,Pacific Time
+America/Whitehorse,Yukon Time
+America/Winnipeg,Central Time
+America/Yakutat,Alaska Time
+Antarctica/Casey,Australian Western Standard Time
+Antarctica/Davis,Davis Time
+Antarctica/DumontDUrville,Dumont d’Urville Time
+Antarctica/Macquarie,Australian Eastern Time
+Antarctica/Mawson,Mawson Time
+Antarctica/McMurdo,New Zealand Time
+Antarctica/Palmer,Palmer Land Time
+Antarctica/Rothera,Rothera Time
+Antarctica/Syowa,Syowa Time
+Antarctica/Troll,Troll Station Time
+Antarctica/Vostok,Vostok Time
+Arctic/Longyearbyen,Central European Time
+Asia/Aden,Arabian Standard Time
+Asia/Almaty,Kazakhstan Time
+Asia/Amman,Jordan Time
+Asia/Anadyr,Kamchatka Standard Time
+Asia/Aqtau,Kazakhstan Time
+Asia/Aqtobe,Kazakhstan Time
+Asia/Ashgabat,Turkmenistan Standard Time
+Asia/Atyrau,Kazakhstan Time
+Asia/Baghdad,Arabian Standard Time
+Asia/Bahrain,Arabian Standard Time
+Asia/Baku,Azerbaijan Standard Time
+Asia/Bangkok,Indochina Time
+Asia/Barnaul,Krasnoyarsk Standard Time
+Asia/Beirut,Eastern European Time
+Asia/Bishkek,Kyrgyzstan Time
+Asia/Brunei,Brunei Time
+Asia/Calcutta,India Standard Time
+Asia/Chita,Yakutsk Standard Time
+Asia/Colombo,India Standard Time
+Asia/Damascus,Syria Time
+Asia/Dhaka,Bangladesh Standard Time
+Asia/Dili,Timor-Leste Time
+Asia/Dubai,Gulf Standard Time
+Asia/Dushanbe,Tajikistan Time
+Asia/Famagusta,Eastern European Time
+Asia/Gaza,Eastern European Time
+Asia/Hebron,Eastern European Time
+Asia/Hong_Kong,Hong Kong Standard Time
+Asia/Hovd,Khovd Standard Time
+Asia/Irkutsk,Irkutsk Standard Time
+Asia/Jakarta,Western Indonesia Time
+Asia/Jayapura,Eastern Indonesia Time
+Asia/Jerusalem,Israel Time
+Asia/Kabul,Afghanistan Time
+Asia/Kamchatka,Kamchatka Standard Time
+Asia/Karachi,Pakistan Standard Time
+Asia/Katmandu,Nepal Time
+Asia/Khandyga,Yakutsk Standard Time
+Asia/Krasnoyarsk,Krasnoyarsk Standard Time
+Asia/Kuala_Lumpur,Malaysia Time
+Asia/Kuching,Malaysia Time
+Asia/Kuwait,Arabian Standard Time
+Asia/Macau,China Standard Time
+Asia/Magadan,Magadan Standard Time
+Asia/Makassar,Central Indonesia Time
+Asia/Manila,Philippine Standard Time
+Asia/Muscat,Gulf Standard Time
+Asia/Nicosia,Eastern European Time
+Asia/Novokuznetsk,Krasnoyarsk Standard Time
+Asia/Novosibirsk,Krasnoyarsk Standard Time
+Asia/Omsk,Omsk Standard Time
+Asia/Oral,Kazakhstan Time
+Asia/Phnom_Penh,Indochina Time
+Asia/Pontianak,Western Indonesia Time
+Asia/Pyongyang,Korean Standard Time
+Asia/Qatar,Arabian Standard Time
+Asia/Qostanay,Kazakhstan Time
+Asia/Qyzylorda,Kazakhstan Time
+Asia/Rangoon,Myanmar Time
+Asia/Riyadh,Arabian Standard Time
+Asia/Saigon,Indochina Time
+Asia/Sakhalin,Magadan Standard Time
+Asia/Samarkand,Uzbekistan Standard Time
+Asia/Seoul,Korean Standard Time
+Asia/Shanghai,China Standard Time
+Asia/Singapore,Singapore Standard Time
+Asia/Srednekolymsk,Magadan Standard Time
+Asia/Taipei,Taiwan Standard Time
+Asia/Tashkent,Uzbekistan Standard Time
+Asia/Tbilisi,Georgia Standard Time
+Asia/Tehran,Iran Standard Time
+Asia/Thimphu,Bhutan Time
+Asia/Tokyo,Japan Standard Time
+Asia/Tomsk,Krasnoyarsk Standard Time
+Asia/Ulaanbaatar,Ulaanbaatar Standard Time
+Asia/Urumqi,Ürümqi Time
+Asia/Ust-Nera,Vladivostok Standard Time
+Asia/Vientiane,Indochina Time
+Asia/Vladivostok,Vladivostok Standard Time
+Asia/Yakutsk,Yakutsk Standard Time
+Asia/Yekaterinburg,Yekaterinburg Standard Time
+Asia/Yerevan,Armenia Standard Time
+Atlantic/Azores,Azores Time
+Atlantic/Bermuda,Atlantic Time
+Atlantic/Canary,Western European Time
+Atlantic/Cape_Verde,Cape Verde Standard Time
+Atlantic/Faeroe,Western European Time
+Atlantic/Madeira,Western European Time
+Atlantic/Reykjavik,Greenwich Mean Time
+Atlantic/South_Georgia,South Georgia Time
+Atlantic/St_Helena,Greenwich Mean Time
+Atlantic/Stanley,Falkland Islands Standard Time
+Australia/Adelaide,Australian Central Time
+Australia/Brisbane,Australian Eastern Standard Time
+Australia/Broken_Hill,Australian Central Time
+Australia/Darwin,Australian Central Standard Time
+Australia/Eucla,Australian Central Western Standard Time
+Australia/Hobart,Australian Eastern Time
+Australia/Lindeman,Australian Eastern Standard Time
+Australia/Lord_Howe,Lord Howe Time
+Australia/Melbourne,Australian Eastern Time
+Australia/Perth,Australian Western Standard Time
+Australia/Sydney,Australian Eastern Time
+Europe/Amsterdam,Central European Time
+Europe/Andorra,Central European Time
+Europe/Astrakhan,Samara Standard Time
+Europe/Athens,Eastern European Time
+Europe/Belgrade,Central European Time
+Europe/Berlin,Central European Time
+Europe/Bratislava,Central European Time
+Europe/Brussels,Central European Time
+Europe/Bucharest,Eastern European Time
+Europe/Budapest,Central European Time
+Europe/Busingen,Central European Time
+Europe/Chisinau,Eastern European Time
+Europe/Copenhagen,Central European Time
+Europe/Dublin,Ireland Time
+Europe/Gibraltar,Central European Time
+Europe/Guernsey,Guernsey Time
+Europe/Helsinki,Eastern European Time
+Europe/Isle_of_Man,Isle of Man Time
+Europe/Istanbul,Türkiye Standard Time
+Europe/Jersey,Jersey Time
+Europe/Kaliningrad,Eastern European Standard Time
+Europe/Kiev,Eastern European Time
+Europe/Kirov,Moscow Standard Time
+Europe/Lisbon,Western European Time
+Europe/Ljubljana,Central European Time
+Europe/London,United Kingdom Time
+Europe/Luxembourg,Central European Time
+Europe/Madrid,Central European Time
+Europe/Malta,Central European Time
+Europe/Mariehamn,Eastern European Time
+Europe/Minsk,Moscow Standard Time
+Europe/Monaco,Central European Time
+Europe/Moscow,Moscow Standard Time
+Europe/Oslo,Central European Time
+Europe/Paris,Central European Time
+Europe/Podgorica,Central European Time
+Europe/Prague,Central European Time
+Europe/Riga,Eastern European Time
+Europe/Rome,Central European Time
+Europe/Samara,Samara Standard Time
+Europe/San_Marino,Central European Time
+Europe/Sarajevo,Central European Time
+Europe/Saratov,Samara Standard Time
+Europe/Simferopol,Moscow Standard Time
+Europe/Skopje,Central European Time
+Europe/Sofia,Eastern European Time
+Europe/Stockholm,Central European Time
+Europe/Tallinn,Eastern European Time
+Europe/Tirane,Central European Time
+Europe/Ulyanovsk,Samara Standard Time
+Europe/Vaduz,Central European Time
+Europe/Vatican,Central European Time
+Europe/Vienna,Central European Time
+Europe/Vilnius,Eastern European Time
+Europe/Volgograd,Moscow Standard Time
+Europe/Warsaw,Central European Time
+Europe/Zagreb,Central European Time
+Europe/Zurich,Central European Time
+Indian/Antananarivo,East Africa Time
+Indian/Chagos,Indian Ocean Time
+Indian/Christmas,Christmas Island Time
+Indian/Cocos,Cocos Islands Time
+Indian/Comoro,East Africa Time
+Indian/Kerguelen,French Southern & Antarctic Time
+Indian/Mahe,Seychelles Time
+Indian/Maldives,Maldives Time
+Indian/Mauritius,Mauritius Standard Time
+Indian/Mayotte,East Africa Time
+Indian/Reunion,Réunion Time
+Pacific/Apia,Samoa Standard Time
+Pacific/Auckland,New Zealand Time
+Pacific/Bougainville,Bougainville Time
+Pacific/Chatham,Chatham Time
+Pacific/Easter,Easter Island Time
+Pacific/Efate,Vanuatu Standard Time
+Pacific/Enderbury,Phoenix Islands Time
+Pacific/Fakaofo,Tokelau Time
+Pacific/Fiji,Fiji Standard Time
+Pacific/Funafuti,Tuvalu Time
+Pacific/Galapagos,Galapagos Time
+Pacific/Gambier,Gambier Time
+Pacific/Guadalcanal,Solomon Islands Time
+Pacific/Guam,Chamorro Standard Time
+Pacific/Honolulu,Hawaii-Aleutian Standard Time
+Pacific/Kiritimati,Line Islands Time
+Pacific/Kosrae,Kosrae Time
+Pacific/Kwajalein,Marshall Islands Time
+Pacific/Majuro,Marshall Islands Time
+Pacific/Marquesas,Marquesas Time
+Pacific/Midway,American Samoa Standard Time
+Pacific/Nauru,Nauru Time
+Pacific/Niue,Niue Time
+Pacific/Norfolk,Norfolk Island Time
+Pacific/Noumea,New Caledonia Standard Time
+Pacific/Pago_Pago,American Samoa Standard Time
+Pacific/Palau,Palau Time
+Pacific/Pitcairn,Pitcairn Time
+Pacific/Ponape,Pohnpei Time
+Pacific/Port_Moresby,Papua New Guinea Time
+Pacific/Rarotonga,Cook Islands Standard Time
+Pacific/Saipan,Chamorro Standard Time
+Pacific/Tahiti,Tahiti Time
+Pacific/Tarawa,Gilbert Islands Time
+Pacific/Tongatapu,Tonga Standard Time
+Pacific/Truk,Chuuk Time
+Pacific/Wake,Wake Island Time
+Pacific/Wallis,Wallis & Futuna Time

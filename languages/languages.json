@@ -1,2581 +1,1346 @@
 [
   {
     "language": "aa",
-    "iso3": "aar",
     "name": "Afar",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ab",
-    "iso3": "abk",
     "name": "Abkhazian",
     "name_local": "Аԥсшәа",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ae",
-    "iso3": "ave",
     "name": "Avestan",
     "name_local": null,
-    "script": "Avst",
-    "direction": "rtl",
-    "countries": []
+    "direction": "rtl"
   },
   {
     "language": "af",
-    "iso3": "afr",
     "name": "Afrikaans",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "NA",
-      "ZA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ak",
-    "iso3": "aka",
     "name": "Akan",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "am",
-    "iso3": "amh",
     "name": "Amharic",
     "name_local": "አማርኛ",
-    "script": "Ethi",
-    "direction": "ltr",
-    "countries": [
-      "ET"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "an",
-    "iso3": "arg",
     "name": "Aragonese",
     "name_local": "aragonés",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ar",
-    "iso3": "ara",
     "name": "Arabic",
     "name_local": "العربية",
-    "script": "Arab",
-    "direction": "rtl",
-    "countries": [
-      "AE",
-      "BH",
-      "DJ",
-      "DZ",
-      "EG",
-      "ER",
-      "IL",
-      "IQ",
-      "JO",
-      "KM",
-      "KW",
-      "LB",
-      "LY",
-      "MA",
-      "MR",
-      "OM",
-      "PS",
-      "QA",
-      "SA",
-      "SD",
-      "SO",
-      "SY",
-      "TD",
-      "TN",
-      "YE"
-    ]
+    "direction": "rtl"
   },
   {
     "language": "as",
-    "iso3": "asm",
     "name": "Assamese",
     "name_local": "অসমীয়া",
-    "script": "Beng",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "av",
-    "iso3": "ava",
     "name": "Avaric",
     "name_local": null,
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ay",
-    "iso3": "aym",
     "name": "Aymara",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "BO",
-      "PE"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "az",
-    "iso3": "aze",
     "name": "Azerbaijani",
     "name_local": "azərbaycan",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "AZ"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ba",
-    "iso3": "bak",
     "name": "Bashkir",
     "name_local": "башҡорт",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "bar",
-    "iso3": "bar",
     "name": "Bavarian",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "AT"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "be",
-    "iso3": "bel",
     "name": "Belarusian",
     "name_local": "беларуская",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": [
-      "BY"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ber",
-    "iso3": "ber",
     "name": "Berber languages",
     "name_local": null,
-    "script": null,
-    "direction": "ltr",
-    "countries": [
-      "EH",
-      "MA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "bg",
-    "iso3": "bul",
     "name": "Bulgarian",
     "name_local": "български",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": [
-      "BG"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "bi",
-    "iso3": "bis",
     "name": "Bislama",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "VU"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "bm",
-    "iso3": "bam",
     "name": "Bambara",
     "name_local": "bamanakan",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "bn",
-    "iso3": "ben",
     "name": "Bangla",
     "name_local": "বাংলা",
-    "script": "Beng",
-    "direction": "ltr",
-    "countries": [
-      "BD"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "bo",
-    "iso3": "bod",
     "name": "Tibetan",
     "name_local": "བོད་སྐད་",
-    "script": "Tibt",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "br",
-    "iso3": "bre",
     "name": "Breton",
     "name_local": "brezhoneg",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "bs",
-    "iso3": "bos",
     "name": "Bosnian",
     "name_local": "bosanski",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "BA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "bwg",
-    "iso3": "bwg",
     "name": "Barwe",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "ZW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "bzj",
-    "iso3": "bzj",
     "name": "Belize Kriol English",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "BZ"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ca",
-    "iso3": "cat",
     "name": "Catalan",
     "name_local": "català",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "AD"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "cal",
-    "iso3": "cal",
     "name": "Carolinian",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "MP"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ce",
-    "iso3": "che",
     "name": "Chechen",
     "name_local": "нохчийн",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ch",
-    "iso3": "cha",
     "name": "Chamorro",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "GU",
-      "MP"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ckb",
-    "iso3": "ckb",
     "name": "Central Kurdish",
     "name_local": "کوردیی ناوەندی",
-    "script": "Arab",
-    "direction": "rtl",
-    "countries": [
-      "IQ"
-    ]
+    "direction": "rtl"
   },
   {
     "language": "cnr",
-    "iso3": "cnr",
     "name": "Montenegrin",
     "name_local": null,
-    "script": null,
-    "direction": "ltr",
-    "countries": [
-      "ME"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "co",
-    "iso3": "cos",
     "name": "Corsican",
     "name_local": "corsu",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "cr",
-    "iso3": "cre",
     "name": "Cree",
     "name_local": null,
-    "script": "Cans",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "crs",
-    "iso3": "crs",
     "name": "Seselwa Creole French",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "SC"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "cs",
-    "iso3": "ces",
     "name": "Czech",
     "name_local": "čeština",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "CZ"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "cu",
-    "iso3": "chu",
     "name": "Church Slavic",
     "name_local": null,
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "cv",
-    "iso3": "chv",
     "name": "Chuvash",
     "name_local": "чӑваш чӗлхи",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "cy",
-    "iso3": "cym",
     "name": "Welsh",
     "name_local": "Cymraeg",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "da",
-    "iso3": "dan",
     "name": "Danish",
     "name_local": "dansk",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "DK",
-      "FO"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "de",
-    "iso3": "deu",
     "name": "German",
     "name_local": "Deutsch",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "BE",
-      "DE",
-      "LI",
-      "LU",
-      "NA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "dv",
-    "iso3": "div",
     "name": "Divehi",
     "name_local": null,
-    "script": "Thaa",
-    "direction": "rtl",
-    "countries": [
-      "MV"
-    ]
+    "direction": "rtl"
   },
   {
     "language": "dz",
-    "iso3": "dzo",
     "name": "Dzongkha",
     "name_local": "རྫོང་ཁ",
-    "script": "Tibt",
-    "direction": "ltr",
-    "countries": [
-      "BT"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ee",
-    "iso3": "ewe",
     "name": "Ewe",
     "name_local": "eʋegbe",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "el",
-    "iso3": "ell",
     "name": "Greek",
     "name_local": "Ελληνικά",
-    "script": "Grek",
-    "direction": "ltr",
-    "countries": [
-      "CY",
-      "GR"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "en",
-    "iso3": "eng",
     "name": "English",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "AG",
-      "AI",
-      "AS",
-      "AU",
-      "BB",
-      "BM",
-      "BQ",
-      "BS",
-      "BW",
-      "BZ",
-      "CA",
-      "CC",
-      "CK",
-      "CM",
-      "CW",
-      "CX",
-      "DM",
-      "ER",
-      "FJ",
-      "FK",
-      "FM",
-      "GB",
-      "GD",
-      "GG",
-      "GH",
-      "GI",
-      "GM",
-      "GS",
-      "GU",
-      "GY",
-      "HK",
-      "HM",
-      "IE",
-      "IM",
-      "IN",
-      "IO",
-      "JE",
-      "JM",
-      "KE",
-      "KI",
-      "KN",
-      "KY",
-      "LC",
-      "LR",
-      "LS",
-      "MH",
-      "MP",
-      "MS",
-      "MT",
-      "MU",
-      "MW",
-      "MY",
-      "NA",
-      "NF",
-      "NG",
-      "NR",
-      "NU",
-      "NZ",
-      "PG",
-      "PH",
-      "PK",
-      "PN",
-      "PR",
-      "PW",
-      "RW",
-      "SB",
-      "SC",
-      "SD",
-      "SG",
-      "SH",
-      "SL",
-      "SS",
-      "SX",
-      "SZ",
-      "TC",
-      "TK",
-      "TO",
-      "TT",
-      "TV",
-      "TZ",
-      "UG",
-      "UM",
-      "US",
-      "VC",
-      "VG",
-      "VI",
-      "VU",
-      "WS",
-      "ZA",
-      "ZM",
-      "ZW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "eo",
-    "iso3": "epo",
     "name": "Esperanto",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "es",
-    "iso3": "spa",
     "name": "Spanish",
     "name_local": "español",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "AR",
-      "BO",
-      "BZ",
-      "CL",
-      "CO",
-      "CR",
-      "CU",
-      "DO",
-      "EC",
-      "EH",
-      "ES",
-      "GQ",
-      "GT",
-      "GU",
-      "HN",
-      "MX",
-      "NI",
-      "PA",
-      "PE",
-      "PR",
-      "PY",
-      "SV",
-      "UY",
-      "VE"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "et",
-    "iso3": "est",
     "name": "Estonian",
     "name_local": "eesti",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "EE"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "eu",
-    "iso3": "eus",
     "name": "Basque",
     "name_local": "euskara",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "fa",
-    "iso3": "fas",
     "name": "Persian",
     "name_local": "فارسی",
-    "script": "Arab",
-    "direction": "rtl",
-    "countries": [
-      "IR"
-    ]
+    "direction": "rtl"
   },
   {
     "language": "ff",
-    "iso3": "ful",
     "name": "Fula",
     "name_local": "Pulaar",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "fi",
-    "iso3": "fin",
     "name": "Finnish",
     "name_local": "suomi",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "FI"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "fil",
-    "iso3": "fil",
     "name": "Filipino",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "PH"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "fj",
-    "iso3": "fij",
     "name": "Fijian",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "FJ"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "fo",
-    "iso3": "fao",
     "name": "Faroese",
     "name_local": "føroyskt",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "FO"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "fr",
-    "iso3": "fra",
     "name": "French",
     "name_local": "français",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "BE",
-      "BF",
-      "BI",
-      "BJ",
-      "BL",
-      "CD",
-      "CF",
-      "CG",
-      "CH",
-      "CI",
-      "CM",
-      "DJ",
-      "FR",
-      "GA",
-      "GF",
-      "GG",
-      "GN",
-      "GP",
-      "GQ",
-      "HT",
-      "JE",
-      "KM",
-      "LB",
-      "LU",
-      "MC",
-      "MF",
-      "MG",
-      "ML",
-      "MQ",
-      "MU",
-      "NC",
-      "NE",
-      "PF",
-      "PM",
-      "RE",
-      "RW",
-      "SC",
-      "SN",
-      "SX",
-      "TD",
-      "TF",
-      "TG",
-      "VU",
-      "WF",
-      "YT"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "fy",
-    "iso3": "fry",
     "name": "Western Frisian",
     "name_local": "Frysk",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ga",
-    "iso3": "gle",
     "name": "Irish",
     "name_local": "Gaeilge",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "IE"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "gd",
-    "iso3": "gla",
     "name": "Scottish Gaelic",
     "name_local": "Gàidhlig",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "gil",
-    "iso3": "gil",
     "name": "Gilbertese",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "KI"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "gl",
-    "iso3": "glg",
     "name": "Galician",
     "name_local": "galego",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "gn",
-    "iso3": "grn",
     "name": "Guarani",
     "name_local": "avañe’ẽ",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "AR",
-      "BO",
-      "PY"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "gsw",
-    "iso3": "gsw",
     "name": "Swiss German",
     "name_local": "Schwiizertüütsch",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "CH"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "gu",
-    "iso3": "guj",
     "name": "Gujarati",
     "name_local": "ગુજરાતી",
-    "script": "Gujr",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "gv",
-    "iso3": "glv",
     "name": "Manx",
     "name_local": "Gaelg",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "IM"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ha",
-    "iso3": "hau",
     "name": "Hausa",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "he",
-    "iso3": "heb",
     "name": "Hebrew",
     "name_local": "עברית",
-    "script": "Hebr",
-    "direction": "rtl",
-    "countries": [
-      "IL"
-    ]
+    "direction": "rtl"
   },
   {
     "language": "hi",
-    "iso3": "hin",
     "name": "Hindi",
     "name_local": "हिन्दी",
-    "script": "Deva",
-    "direction": "ltr",
-    "countries": [
-      "IN"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "hif",
-    "iso3": "hif",
     "name": "Fiji Hindi",
     "name_local": null,
-    "script": "Deva",
-    "direction": "ltr",
-    "countries": [
-      "FJ"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ho",
-    "iso3": "hmo",
     "name": "Hiri Motu",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "PG"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "hr",
-    "iso3": "hrv",
     "name": "Croatian",
     "name_local": "hrvatski",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "BA",
-      "HR"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ht",
-    "iso3": "hat",
     "name": "Haitian Creole",
     "name_local": "Kreyòl Ayisyen",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "HT"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "hu",
-    "iso3": "hun",
     "name": "Hungarian",
     "name_local": "magyar",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "HU"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "hy",
-    "iso3": "hye",
     "name": "Armenian",
     "name_local": "հայերեն",
-    "script": "Armn",
-    "direction": "ltr",
-    "countries": [
-      "AM"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "hz",
-    "iso3": "her",
     "name": "Herero",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "NA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ia",
-    "iso3": "ina",
     "name": "Interlingua",
     "name_local": "interlingua",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "id",
-    "iso3": "ind",
     "name": "Indonesian",
     "name_local": "Indonesia",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "ID"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ie",
-    "iso3": "ile",
     "name": "Interlingue",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ig",
-    "iso3": "ibo",
     "name": "Igbo",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ii",
-    "iso3": "iii",
     "name": "Sichuan Yi",
     "name_local": "ꆈꌠꉙ",
-    "script": "Yiii",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ik",
-    "iso3": "ipk",
     "name": "Inupiaq",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "io",
-    "iso3": "ido",
     "name": "Ido",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "is",
-    "iso3": "isl",
     "name": "Icelandic",
     "name_local": "íslenska",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "IS"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "it",
-    "iso3": "ita",
     "name": "Italian",
     "name_local": "italiano",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "CH",
-      "IT",
-      "SM",
-      "VA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "iu",
-    "iso3": "iku",
     "name": "Inuktitut",
     "name_local": null,
-    "script": "Cans",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ja",
-    "iso3": "jpn",
     "name": "Japanese",
     "name_local": "日本語",
-    "script": "Jpan",
-    "direction": "ltr",
-    "countries": [
-      "JP"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "jam",
-    "iso3": "jam",
     "name": "Jamaican Creole English",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "JM"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "jv",
-    "iso3": "jav",
     "name": "Javanese",
     "name_local": "Jawa",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ka",
-    "iso3": "kat",
     "name": "Georgian",
     "name_local": "ქართული",
-    "script": "Geor",
-    "direction": "ltr",
-    "countries": [
-      "GE"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "kck",
-    "iso3": "kck",
     "name": "Kalanga",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "ZW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "kg",
-    "iso3": "kon",
     "name": "Kongo",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "CD",
-      "CG"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "khi",
-    "iso3": "khi",
     "name": "Khoisan languages",
     "name_local": null,
-    "script": null,
-    "direction": "ltr",
-    "countries": [
-      "ZW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ki",
-    "iso3": "kik",
     "name": "Kikuyu",
     "name_local": "Gikuyu",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "kj",
-    "iso3": "kua",
     "name": "Kuanyama",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "kk",
-    "iso3": "kaz",
     "name": "Kazakh",
     "name_local": "қазақ тілі",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": [
-      "KZ"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "kl",
-    "iso3": "kal",
     "name": "Kalaallisut",
     "name_local": "kalaallisut",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "GL"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "km",
-    "iso3": "khm",
     "name": "Khmer",
     "name_local": "ខ្មែរ",
-    "script": "Khmr",
-    "direction": "ltr",
-    "countries": [
-      "KH"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "kn",
-    "iso3": "kan",
     "name": "Kannada",
     "name_local": "ಕನ್ನಡ",
-    "script": "Knda",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ko",
-    "iso3": "kor",
     "name": "Korean",
     "name_local": "한국어",
-    "script": "Kore",
-    "direction": "ltr",
-    "countries": [
-      "KP",
-      "KR"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "kr",
-    "iso3": "kau",
     "name": "Kanuri",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ks",
-    "iso3": "kas",
     "name": "Kashmiri",
     "name_local": "کٲشُر",
-    "script": "Arab",
-    "direction": "rtl",
-    "countries": []
+    "direction": "rtl"
   },
   {
     "language": "ku",
-    "iso3": "kur",
     "name": "Kurdish",
     "name_local": "kurdî (kurmancî)",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "kv",
-    "iso3": "kom",
     "name": "Komi",
     "name_local": null,
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "kw",
-    "iso3": "cor",
     "name": "Cornish",
     "name_local": "kernewek",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "kwn",
-    "iso3": "kwn",
     "name": "Kwangali",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "NA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ky",
-    "iso3": "kir",
     "name": "Kyrgyz",
     "name_local": "кыргызча",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": [
-      "KG"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "la",
-    "iso3": "lat",
     "name": "Latin",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "VA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "lb",
-    "iso3": "ltz",
     "name": "Luxembourgish",
     "name_local": "Lëtzebuergesch",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "LU"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "lg",
-    "iso3": "lug",
     "name": "Ganda",
     "name_local": "Luganda",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "li",
-    "iso3": "lim",
     "name": "Limburgish",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ln",
-    "iso3": "lin",
     "name": "Lingala",
     "name_local": "lingála",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "CD",
-      "CG"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "lo",
-    "iso3": "lao",
     "name": "Lao",
     "name_local": "ລາວ",
-    "script": "Laoo",
-    "direction": "ltr",
-    "countries": [
-      "LA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "loz",
-    "iso3": "loz",
     "name": "Lozi",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "NA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "lt",
-    "iso3": "lit",
     "name": "Lithuanian",
     "name_local": "lietuvių",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "LT"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "lu",
-    "iso3": "lub",
     "name": "Luba-Katanga",
     "name_local": "Tshiluba",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "lua",
-    "iso3": "lua",
     "name": "Luba-Lulua",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "CD"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "lv",
-    "iso3": "lav",
     "name": "Latvian",
     "name_local": "latviešu",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "LV"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "mey",
-    "iso3": "mey",
     "name": "Hassaniyya",
     "name_local": null,
-    "script": "Arab",
-    "direction": "rtl",
-    "countries": [
-      "EH"
-    ]
+    "direction": "rtl"
   },
   {
     "language": "mfe",
-    "iso3": "mfe",
     "name": "Morisyen",
     "name_local": "kreol morisien",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "MU"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "mg",
-    "iso3": "mlg",
     "name": "Malagasy",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "MG"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "mh",
-    "iso3": "mah",
     "name": "Marshallese",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "MH"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "mi",
-    "iso3": "mri",
     "name": "Māori",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "NZ"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "mk",
-    "iso3": "mkd",
     "name": "Macedonian",
     "name_local": "македонски",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": [
-      "MK"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ml",
-    "iso3": "mal",
     "name": "Malayalam",
     "name_local": "മലയാളം",
-    "script": "Mlym",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "mn",
-    "iso3": "mon",
     "name": "Mongolian",
     "name_local": "монгол",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": [
-      "MN"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "mr",
-    "iso3": "mar",
     "name": "Marathi",
     "name_local": "मराठी",
-    "script": "Deva",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ms",
-    "iso3": "msa",
     "name": "Malay",
     "name_local": "Melayu",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "BN",
-      "MY",
-      "SG"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "mt",
-    "iso3": "mlt",
     "name": "Maltese",
     "name_local": "Malti",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "MT"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "my",
-    "iso3": "mya",
     "name": "Burmese",
     "name_local": "မြန်မာ",
-    "script": "Mymr",
-    "direction": "ltr",
-    "countries": [
-      "MM"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "na",
-    "iso3": "nau",
     "name": "Nauru",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "NR"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "naq",
-    "iso3": "naq",
     "name": "Nama",
     "name_local": "Khoekhoegowab",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "NA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "nb",
-    "iso3": "nob",
     "name": "Norwegian Bokmål",
     "name_local": "norsk bokmål",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "NO"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "nd",
-    "iso3": "nde",
     "name": "North Ndebele",
     "name_local": "isiNdebele",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "ZW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ndc",
-    "iso3": "ndc",
     "name": "Ndau",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "ZW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ne",
-    "iso3": "nep",
     "name": "Nepali",
     "name_local": "नेपाली",
-    "script": "Deva",
-    "direction": "ltr",
-    "countries": [
-      "NP"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ng",
-    "iso3": "ndo",
     "name": "Ndonga",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "NA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "niu",
-    "iso3": "niu",
     "name": "Niuean",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "NU"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "nl",
-    "iso3": "nld",
     "name": "Dutch",
     "name_local": "Nederlands",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "AW",
-      "BE",
-      "BQ",
-      "CW",
-      "NL",
-      "SR",
-      "SX"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "nn",
-    "iso3": "nno",
     "name": "Norwegian Nynorsk",
     "name_local": "norsk nynorsk",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "NO"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "no",
-    "iso3": "nor",
     "name": "Norwegian",
     "name_local": "norsk",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "BV",
-      "SJ"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "nr",
-    "iso3": "nbl",
     "name": "South Ndebele",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "ZA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "nrf",
-    "iso3": "nrf",
     "name": "Jèrriais",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "GG",
-      "JE"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "nso",
-    "iso3": "nso",
     "name": "Northern Sotho",
     "name_local": "Sesotho sa Leboa",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "ZA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "nv",
-    "iso3": "nav",
     "name": "Navajo",
     "name_local": "Diné Bizaad",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ny",
-    "iso3": "nya",
     "name": "Nyanja",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "MW",
-      "ZW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "nzs",
-    "iso3": "nzs",
     "name": "New Zealand Sign Language",
     "name_local": null,
-    "script": null,
-    "direction": "ltr",
-    "countries": [
-      "NZ"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "oc",
-    "iso3": "oci",
     "name": "Occitan",
     "name_local": "occitan",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "oj",
-    "iso3": "oji",
     "name": "Ojibwa",
     "name_local": null,
-    "script": "Cans",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "om",
-    "iso3": "orm",
     "name": "Oromo",
     "name_local": "Oromoo",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "or",
-    "iso3": "ori",
     "name": "Odia",
     "name_local": "ଓଡ଼ିଆ",
-    "script": "Orya",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "os",
-    "iso3": "oss",
     "name": "Ossetic",
     "name_local": "ирон",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "pa",
-    "iso3": "pan",
     "name": "Punjabi",
     "name_local": "ਪੰਜਾਬੀ",
-    "script": "Guru",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "pap",
-    "iso3": "pap",
     "name": "Papiamento",
     "name_local": "Papiamentu",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "AW",
-      "BQ",
-      "CW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "pau",
-    "iso3": "pau",
     "name": "Palauan",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "PW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "pi",
-    "iso3": "pli",
     "name": "Pali",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "pih",
-    "iso3": "pih",
     "name": "Pitcairn-Norfolk",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "NF"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "pl",
-    "iso3": "pol",
     "name": "Polish",
     "name_local": "polski",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "PL"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "pov",
-    "iso3": "pov",
     "name": "Upper Guinea Crioulo",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "GW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "prs",
-    "iso3": "prs",
     "name": "Dari",
     "name_local": null,
-    "script": null,
-    "direction": "ltr",
-    "countries": [
-      "AF"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ps",
-    "iso3": "pus",
     "name": "Pashto",
     "name_local": "پښتو",
-    "script": "Arab",
-    "direction": "rtl",
-    "countries": [
-      "AF"
-    ]
+    "direction": "rtl"
   },
   {
     "language": "pt",
-    "iso3": "por",
     "name": "Portuguese",
     "name_local": "português",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "AO",
-      "BR",
-      "CV",
-      "GQ",
-      "GW",
-      "MO",
-      "MZ",
-      "PT",
-      "ST",
-      "TL"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "qu",
-    "iso3": "que",
     "name": "Quechua",
     "name_local": "Runasimi",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "BO",
-      "PE"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "rar",
-    "iso3": "rar",
     "name": "Rarotongan",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "CK"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "rm",
-    "iso3": "roh",
     "name": "Romansh",
     "name_local": "rumantsch",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "CH"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "rn",
-    "iso3": "run",
     "name": "Rundi",
     "name_local": "Ikirundi",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "BI"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ro",
-    "iso3": "ron",
     "name": "Romanian",
     "name_local": "română",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "MD",
-      "RO"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ru",
-    "iso3": "rus",
     "name": "Russian",
     "name_local": "русский",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": [
-      "AZ",
-      "BY",
-      "KG",
-      "KZ",
-      "RU",
-      "TJ",
-      "TM",
-      "UZ"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "rw",
-    "iso3": "kin",
     "name": "Kinyarwanda",
     "name_local": "Ikinyarwanda",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "RW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "sa",
-    "iso3": "san",
     "name": "Sanskrit",
     "name_local": "संस्कृत भाषा",
-    "script": "Deva",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "sc",
-    "iso3": "srd",
     "name": "Sardinian",
     "name_local": "sardu",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "sd",
-    "iso3": "snd",
     "name": "Sindhi",
     "name_local": "سنڌي",
-    "script": "Arab",
-    "direction": "rtl",
-    "countries": []
+    "direction": "rtl"
   },
   {
     "language": "se",
-    "iso3": "sme",
     "name": "Northern Sami",
     "name_local": "davvisámegiella",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "sg",
-    "iso3": "sag",
     "name": "Sango",
     "name_local": "Sängö",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "CF"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "si",
-    "iso3": "sin",
     "name": "Sinhala",
     "name_local": "සිංහල",
-    "script": "Sinh",
-    "direction": "ltr",
-    "countries": [
-      "LK"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "sk",
-    "iso3": "slk",
     "name": "Slovak",
     "name_local": "slovenčina",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "CZ",
-      "SK"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "sl",
-    "iso3": "slv",
     "name": "Slovenian",
     "name_local": "slovenščina",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "SI"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "sm",
-    "iso3": "smo",
     "name": "Samoan",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "AS",
-      "TK",
-      "WS"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "smi",
-    "iso3": "smi",
     "name": "Sami languages",
     "name_local": null,
-    "script": null,
-    "direction": "ltr",
-    "countries": [
-      "NO"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "sn",
-    "iso3": "sna",
     "name": "Shona",
     "name_local": "chiShona",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "ZW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "so",
-    "iso3": "som",
     "name": "Somali",
     "name_local": "Soomaali",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "SO"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "sq",
-    "iso3": "sqi",
     "name": "Albanian",
     "name_local": "shqip",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "AL",
-      "XK"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "sr",
-    "iso3": "srp",
     "name": "Serbian",
     "name_local": "српски",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": [
-      "BA",
-      "RS",
-      "XK"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ss",
-    "iso3": "ssw",
     "name": "Swati",
     "name_local": "siSwati",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "SZ",
-      "ZA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "st",
-    "iso3": "sot",
     "name": "Southern Sotho",
     "name_local": "Sesotho",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "LS",
-      "ZA",
-      "ZW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "su",
-    "iso3": "sun",
     "name": "Sundanese",
     "name_local": "Basa Sunda",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "sv",
-    "iso3": "swe",
     "name": "Swedish",
     "name_local": "svenska",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "AX",
-      "FI",
-      "SE"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "sw",
-    "iso3": "swa",
     "name": "Swahili",
     "name_local": "Kiswahili",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "CD",
-      "KE",
-      "TZ",
-      "UG"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "syr",
-    "iso3": "syr",
     "name": "Syriac",
     "name_local": "ܣܘܪܝܝܐ",
-    "script": "Syrc",
-    "direction": "rtl",
-    "countries": [
-      "IQ"
-    ]
+    "direction": "rtl"
   },
   {
     "language": "ta",
-    "iso3": "tam",
     "name": "Tamil",
     "name_local": "தமிழ்",
-    "script": "Taml",
-    "direction": "ltr",
-    "countries": [
-      "IN",
-      "LK",
-      "SG"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "te",
-    "iso3": "tel",
     "name": "Telugu",
     "name_local": "తెలుగు",
-    "script": "Telu",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "tet",
-    "iso3": "tet",
     "name": "Tetum",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "TL"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "tg",
-    "iso3": "tgk",
     "name": "Tajik",
     "name_local": "тоҷикӣ",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": [
-      "TJ"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "th",
-    "iso3": "tha",
     "name": "Thai",
     "name_local": "ไทย",
-    "script": "Thai",
-    "direction": "ltr",
-    "countries": [
-      "TH"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ti",
-    "iso3": "tir",
     "name": "Tigrinya",
     "name_local": "ትግርኛ",
-    "script": "Ethi",
-    "direction": "ltr",
-    "countries": [
-      "ER"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "tk",
-    "iso3": "tuk",
     "name": "Turkmen",
     "name_local": "türkmen dili",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "AF",
-      "TM"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "tkl",
-    "iso3": "tkl",
     "name": "Tokelauan",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "TK"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "tl",
-    "iso3": "tgl",
     "name": "Tagalog",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "tn",
-    "iso3": "tsn",
     "name": "Tswana",
     "name_local": "Setswana",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "BW",
-      "NA",
-      "ZA",
-      "ZW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "to",
-    "iso3": "ton",
     "name": "Tongan",
     "name_local": "lea fakatonga",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "TO"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "toi",
-    "iso3": "toi",
     "name": "Tonga (Zambia)",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "ZW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "tpi",
-    "iso3": "tpi",
     "name": "Tok Pisin",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "PG"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "tr",
-    "iso3": "tur",
     "name": "Turkish",
     "name_local": "Türkçe",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "CY",
-      "TR"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ts",
-    "iso3": "tso",
     "name": "Tsonga",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "ZA",
-      "ZW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "tt",
-    "iso3": "tat",
     "name": "Tatar",
     "name_local": "татар",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "tvl",
-    "iso3": "tvl",
     "name": "Tuvalu",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "TV"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "tw",
-    "iso3": "twi",
     "name": "Twi",
     "name_local": null,
-    "script": null,
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ty",
-    "iso3": "tah",
     "name": "Tahitian",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "ug",
-    "iso3": "uig",
     "name": "Uyghur",
     "name_local": "ئۇيغۇرچە",
-    "script": "Arab",
-    "direction": "rtl",
-    "countries": []
+    "direction": "rtl"
   },
   {
     "language": "uk",
-    "iso3": "ukr",
     "name": "Ukrainian",
     "name_local": "українська",
-    "script": "Cyrl",
-    "direction": "ltr",
-    "countries": [
-      "UA"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ur",
-    "iso3": "urd",
     "name": "Urdu",
     "name_local": "اردو",
-    "script": "Arab",
-    "direction": "rtl",
-    "countries": [
-      "PK"
-    ]
+    "direction": "rtl"
   },
   {
     "language": "uz",
-    "iso3": "uzb",
     "name": "Uzbek",
     "name_local": "o‘zbek",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "UZ"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "ve",
-    "iso3": "ven",
     "name": "Venda",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "ZA",
-      "ZW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "vi",
-    "iso3": "vie",
     "name": "Vietnamese",
     "name_local": "Tiếng Việt",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "VN"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "vo",
-    "iso3": "vol",
     "name": "Volapük",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "wa",
-    "iso3": "wln",
     "name": "Walloon",
     "name_local": "walon",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "wo",
-    "iso3": "wol",
     "name": "Wolof",
     "name_local": null,
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "xh",
-    "iso3": "xho",
     "name": "Xhosa",
     "name_local": "IsiXhosa",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "ZA",
-      "ZW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "yi",
-    "iso3": "yid",
     "name": "Yiddish",
     "name_local": "ייִדיש",
-    "script": "Hebr",
-    "direction": "rtl",
-    "countries": []
+    "direction": "rtl"
   },
   {
     "language": "yo",
-    "iso3": "yor",
     "name": "Yoruba",
     "name_local": "Èdè Yorùbá",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "za",
-    "iso3": "zha",
     "name": "Zhuang",
     "name_local": "Vahcuengh",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": []
+    "direction": "ltr"
   },
   {
     "language": "zdj",
-    "iso3": "zdj",
     "name": "Ngazidja Comorian",
     "name_local": null,
-    "script": "Arab",
-    "direction": "rtl",
-    "countries": [
-      "KM"
-    ]
+    "direction": "rtl"
   },
   {
     "language": "zh",
-    "iso3": "zho",
     "name": "Chinese",
     "name_local": "中文",
-    "script": "Hans",
-    "direction": "ltr",
-    "countries": [
-      "CN",
-      "HK",
-      "MO",
-      "SG",
-      "TW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "zib",
-    "iso3": "zib",
     "name": "Zimbabwe Sign Language",
     "name_local": null,
-    "script": null,
-    "direction": "ltr",
-    "countries": [
-      "ZW"
-    ]
+    "direction": "ltr"
   },
   {
     "language": "zu",
-    "iso3": "zul",
     "name": "Zulu",
     "name_local": "isiZulu",
-    "script": "Latn",
-    "direction": "ltr",
-    "countries": [
-      "ZA"
-    ]
+    "direction": "ltr"
   }
 ]

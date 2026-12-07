@@ -1,3346 +1,1674 @@
 [
   {
     "timezone": "Africa/Abidjan",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "Africa/Accra",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "Africa/Addis_Ababa",
-    "name": "East Africa Time",
-    "abbreviation": "EAT",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "East Africa Time"
   },
   {
     "timezone": "Africa/Algiers",
-    "name": "Central European Standard Time",
-    "abbreviation": "CET",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": false
+    "name": "Central European Standard Time"
   },
   {
     "timezone": "Africa/Asmera",
-    "name": "East Africa Time",
-    "abbreviation": "EAT",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "East Africa Time"
   },
   {
     "timezone": "Africa/Bamako",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "Africa/Bangui",
-    "name": "West Africa Time",
-    "abbreviation": "WAT",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": false
+    "name": "West Africa Time"
   },
   {
     "timezone": "Africa/Banjul",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "Africa/Bissau",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "Africa/Blantyre",
-    "name": "Central Africa Time",
-    "abbreviation": "CAT",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "Central Africa Time"
   },
   {
     "timezone": "Africa/Brazzaville",
-    "name": "West Africa Time",
-    "abbreviation": "WAT",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": false
+    "name": "West Africa Time"
   },
   {
     "timezone": "Africa/Bujumbura",
-    "name": "Central Africa Time",
-    "abbreviation": "CAT",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "Central Africa Time"
   },
   {
     "timezone": "Africa/Cairo",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Africa/Casablanca",
-    "name": null,
-    "abbreviation": "+00",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": null
   },
   {
     "timezone": "Africa/Ceuta",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Africa/Conakry",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "Africa/Dakar",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "Africa/Dar_es_Salaam",
-    "name": "East Africa Time",
-    "abbreviation": "EAT",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "East Africa Time"
   },
   {
     "timezone": "Africa/Djibouti",
-    "name": "East Africa Time",
-    "abbreviation": "EAT",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "East Africa Time"
   },
   {
     "timezone": "Africa/Douala",
-    "name": "West Africa Time",
-    "abbreviation": "WAT",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": false
+    "name": "West Africa Time"
   },
   {
     "timezone": "Africa/El_Aaiun",
-    "name": null,
-    "abbreviation": "+00",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": null
   },
   {
     "timezone": "Africa/Freetown",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "Africa/Gaborone",
-    "name": "Central Africa Time",
-    "abbreviation": "CAT",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "Central Africa Time"
   },
   {
     "timezone": "Africa/Harare",
-    "name": "Central Africa Time",
-    "abbreviation": "CAT",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "Central Africa Time"
   },
   {
     "timezone": "Africa/Johannesburg",
-    "name": "South Africa Standard Time",
-    "abbreviation": "SAST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "South Africa Standard Time"
   },
   {
     "timezone": "Africa/Juba",
-    "name": "Central Africa Time",
-    "abbreviation": "CAT",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "Central Africa Time"
   },
   {
     "timezone": "Africa/Kampala",
-    "name": "East Africa Time",
-    "abbreviation": "EAT",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "East Africa Time"
   },
   {
     "timezone": "Africa/Khartoum",
-    "name": "Central Africa Time",
-    "abbreviation": "CAT",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "Central Africa Time"
   },
   {
     "timezone": "Africa/Kigali",
-    "name": "Central Africa Time",
-    "abbreviation": "CAT",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "Central Africa Time"
   },
   {
     "timezone": "Africa/Kinshasa",
-    "name": "West Africa Time",
-    "abbreviation": "WAT",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": false
+    "name": "West Africa Time"
   },
   {
     "timezone": "Africa/Lagos",
-    "name": "West Africa Time",
-    "abbreviation": "WAT",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": false
+    "name": "West Africa Time"
   },
   {
     "timezone": "Africa/Libreville",
-    "name": "West Africa Time",
-    "abbreviation": "WAT",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": false
+    "name": "West Africa Time"
   },
   {
     "timezone": "Africa/Lome",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "Africa/Luanda",
-    "name": "West Africa Time",
-    "abbreviation": "WAT",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": false
+    "name": "West Africa Time"
   },
   {
     "timezone": "Africa/Lubumbashi",
-    "name": "Central Africa Time",
-    "abbreviation": "CAT",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "Central Africa Time"
   },
   {
     "timezone": "Africa/Lusaka",
-    "name": "Central Africa Time",
-    "abbreviation": "CAT",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "Central Africa Time"
   },
   {
     "timezone": "Africa/Malabo",
-    "name": "West Africa Time",
-    "abbreviation": "WAT",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": false
+    "name": "West Africa Time"
   },
   {
     "timezone": "Africa/Maputo",
-    "name": "Central Africa Time",
-    "abbreviation": "CAT",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "Central Africa Time"
   },
   {
     "timezone": "Africa/Maseru",
-    "name": "South Africa Standard Time",
-    "abbreviation": "SAST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "South Africa Standard Time"
   },
   {
     "timezone": "Africa/Mbabane",
-    "name": "South Africa Standard Time",
-    "abbreviation": "SAST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "South Africa Standard Time"
   },
   {
     "timezone": "Africa/Mogadishu",
-    "name": "East Africa Time",
-    "abbreviation": "EAT",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "East Africa Time"
   },
   {
     "timezone": "Africa/Monrovia",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "Africa/Nairobi",
-    "name": "East Africa Time",
-    "abbreviation": "EAT",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "East Africa Time"
   },
   {
     "timezone": "Africa/Ndjamena",
-    "name": "West Africa Time",
-    "abbreviation": "WAT",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": false
+    "name": "West Africa Time"
   },
   {
     "timezone": "Africa/Niamey",
-    "name": "West Africa Time",
-    "abbreviation": "WAT",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": false
+    "name": "West Africa Time"
   },
   {
     "timezone": "Africa/Nouakchott",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "Africa/Ouagadougou",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "Africa/Porto-Novo",
-    "name": "West Africa Time",
-    "abbreviation": "WAT",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": false
+    "name": "West Africa Time"
   },
   {
     "timezone": "Africa/Sao_Tome",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "Africa/Tripoli",
-    "name": "Eastern European Standard Time",
-    "abbreviation": "EET",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "Eastern European Standard Time"
   },
   {
     "timezone": "Africa/Tunis",
-    "name": "Central European Standard Time",
-    "abbreviation": "CET",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": false
+    "name": "Central European Standard Time"
   },
   {
     "timezone": "Africa/Windhoek",
-    "name": "Central Africa Time",
-    "abbreviation": "CAT",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "Central Africa Time"
   },
   {
     "timezone": "America/Adak",
-    "name": null,
-    "abbreviation": "HDT",
-    "offset": "-09:00",
-    "offset_minutes": -540,
-    "dst": true
+    "name": null
   },
   {
     "timezone": "America/Anchorage",
-    "name": "Alaska Time",
-    "abbreviation": "AKDT",
-    "offset": "-08:00",
-    "offset_minutes": -480,
-    "dst": true
+    "name": "Alaska Time"
   },
   {
     "timezone": "America/Anguilla",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Antigua",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Araguaina",
-    "name": "Brasilia Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Brasilia Standard Time"
   },
   {
     "timezone": "America/Argentina/La_Rioja",
-    "name": "Argentina Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Argentina Standard Time"
   },
   {
     "timezone": "America/Argentina/Rio_Gallegos",
-    "name": "Argentina Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Argentina Standard Time"
   },
   {
     "timezone": "America/Argentina/Salta",
-    "name": "Argentina Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Argentina Standard Time"
   },
   {
     "timezone": "America/Argentina/San_Juan",
-    "name": "Argentina Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Argentina Standard Time"
   },
   {
     "timezone": "America/Argentina/San_Luis",
-    "name": "Argentina Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Argentina Standard Time"
   },
   {
     "timezone": "America/Argentina/Tucuman",
-    "name": "Argentina Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Argentina Standard Time"
   },
   {
     "timezone": "America/Argentina/Ushuaia",
-    "name": "Argentina Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Argentina Standard Time"
   },
   {
     "timezone": "America/Aruba",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Asuncion",
-    "name": "Paraguay Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Paraguay Standard Time"
   },
   {
     "timezone": "America/Bahia",
-    "name": "Brasilia Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Brasilia Standard Time"
   },
   {
     "timezone": "America/Bahia_Banderas",
-    "name": "Central Standard Time",
-    "abbreviation": "CST",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": false
+    "name": "Central Standard Time"
   },
   {
     "timezone": "America/Barbados",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Belem",
-    "name": "Brasilia Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Brasilia Standard Time"
   },
   {
     "timezone": "America/Belize",
-    "name": "Central Standard Time",
-    "abbreviation": "CST",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": false
+    "name": "Central Standard Time"
   },
   {
     "timezone": "America/Blanc-Sablon",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Boa_Vista",
-    "name": "Amazon Standard Time",
-    "abbreviation": "-04",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Amazon Standard Time"
   },
   {
     "timezone": "America/Bogota",
-    "name": "Colombia Standard Time",
-    "abbreviation": "-05",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": false
+    "name": "Colombia Standard Time"
   },
   {
     "timezone": "America/Boise",
-    "name": "Mountain Time",
-    "abbreviation": "MDT",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": true
+    "name": "Mountain Time"
   },
   {
     "timezone": "America/Buenos_Aires",
-    "name": "Argentina Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Argentina Standard Time"
   },
   {
     "timezone": "America/Cambridge_Bay",
-    "name": "Mountain Time",
-    "abbreviation": "MDT",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": true
+    "name": "Mountain Time"
   },
   {
     "timezone": "America/Campo_Grande",
-    "name": "Amazon Standard Time",
-    "abbreviation": "-04",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Amazon Standard Time"
   },
   {
     "timezone": "America/Cancun",
-    "name": "Eastern Standard Time",
-    "abbreviation": "EST",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": false
+    "name": "Eastern Standard Time"
   },
   {
     "timezone": "America/Caracas",
-    "name": "Venezuela Time",
-    "abbreviation": "-04",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Venezuela Time"
   },
   {
     "timezone": "America/Catamarca",
-    "name": "Argentina Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Argentina Standard Time"
   },
   {
     "timezone": "America/Cayenne",
-    "name": "French Guiana Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "French Guiana Time"
   },
   {
     "timezone": "America/Cayman",
-    "name": "Eastern Standard Time",
-    "abbreviation": "EST",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": false
+    "name": "Eastern Standard Time"
   },
   {
     "timezone": "America/Chicago",
-    "name": "Central Time",
-    "abbreviation": "CDT",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": true
+    "name": "Central Time"
   },
   {
     "timezone": "America/Chihuahua",
-    "name": "Central Standard Time",
-    "abbreviation": "CST",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": false
+    "name": "Central Standard Time"
   },
   {
     "timezone": "America/Ciudad_Juarez",
-    "name": "Mountain Time",
-    "abbreviation": "MDT",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": true
+    "name": "Mountain Time"
   },
   {
     "timezone": "America/Coral_Harbour",
-    "name": "Eastern Standard Time",
-    "abbreviation": "EST",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": false
+    "name": "Eastern Standard Time"
   },
   {
     "timezone": "America/Cordoba",
-    "name": "Argentina Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Argentina Standard Time"
   },
   {
     "timezone": "America/Costa_Rica",
-    "name": "Central Standard Time",
-    "abbreviation": "CST",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": false
+    "name": "Central Standard Time"
   },
   {
     "timezone": "America/Coyhaique",
-    "name": "Coyhaique Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Coyhaique Time"
   },
   {
     "timezone": "America/Creston",
-    "name": "Mountain Standard Time",
-    "abbreviation": "MST",
-    "offset": "-07:00",
-    "offset_minutes": -420,
-    "dst": false
+    "name": "Mountain Standard Time"
   },
   {
     "timezone": "America/Cuiaba",
-    "name": "Amazon Standard Time",
-    "abbreviation": "-04",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Amazon Standard Time"
   },
   {
     "timezone": "America/Curacao",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Danmarkshavn",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "America/Dawson",
-    "name": "Yukon Time",
-    "abbreviation": "MST",
-    "offset": "-07:00",
-    "offset_minutes": -420,
-    "dst": false
+    "name": "Yukon Time"
   },
   {
     "timezone": "America/Dawson_Creek",
-    "name": "Mountain Standard Time",
-    "abbreviation": "MST",
-    "offset": "-07:00",
-    "offset_minutes": -420,
-    "dst": false
+    "name": "Mountain Standard Time"
   },
   {
     "timezone": "America/Denver",
-    "name": "Mountain Time",
-    "abbreviation": "MDT",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": true
+    "name": "Mountain Time"
   },
   {
     "timezone": "America/Detroit",
-    "name": "Eastern Time",
-    "abbreviation": "EDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Eastern Time"
   },
   {
     "timezone": "America/Dominica",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Edmonton",
-    "name": "Mountain Time",
-    "abbreviation": "MDT",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": true
+    "name": "Mountain Time"
   },
   {
     "timezone": "America/Eirunepe",
-    "name": "Acre Standard Time",
-    "abbreviation": "-05",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": false
+    "name": "Acre Standard Time"
   },
   {
     "timezone": "America/El_Salvador",
-    "name": "Central Standard Time",
-    "abbreviation": "CST",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": false
+    "name": "Central Standard Time"
   },
   {
     "timezone": "America/Fort_Nelson",
-    "name": "Mountain Standard Time",
-    "abbreviation": "MST",
-    "offset": "-07:00",
-    "offset_minutes": -420,
-    "dst": false
+    "name": "Mountain Standard Time"
   },
   {
     "timezone": "America/Fortaleza",
-    "name": "Brasilia Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Brasilia Standard Time"
   },
   {
     "timezone": "America/Glace_Bay",
-    "name": "Atlantic Time",
-    "abbreviation": "ADT",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": true
+    "name": "Atlantic Time"
   },
   {
     "timezone": "America/Godthab",
-    "name": "Greenland Time",
-    "abbreviation": "-01",
-    "offset": "-01:00",
-    "offset_minutes": -60,
-    "dst": true
+    "name": "Greenland Time"
   },
   {
     "timezone": "America/Goose_Bay",
-    "name": "Atlantic Time",
-    "abbreviation": "ADT",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": true
+    "name": "Atlantic Time"
   },
   {
     "timezone": "America/Grand_Turk",
-    "name": "Eastern Time",
-    "abbreviation": "EDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Eastern Time"
   },
   {
     "timezone": "America/Grenada",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Guadeloupe",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Guatemala",
-    "name": "Central Standard Time",
-    "abbreviation": "CST",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": false
+    "name": "Central Standard Time"
   },
   {
     "timezone": "America/Guayaquil",
-    "name": "Ecuador Time",
-    "abbreviation": "-05",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": false
+    "name": "Ecuador Time"
   },
   {
     "timezone": "America/Guyana",
-    "name": "Guyana Time",
-    "abbreviation": "-04",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Guyana Time"
   },
   {
     "timezone": "America/Halifax",
-    "name": "Atlantic Time",
-    "abbreviation": "ADT",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": true
+    "name": "Atlantic Time"
   },
   {
     "timezone": "America/Havana",
-    "name": "Cuba Time",
-    "abbreviation": "CDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Cuba Time"
   },
   {
     "timezone": "America/Hermosillo",
-    "name": "Mexican Pacific Standard Time",
-    "abbreviation": "MST",
-    "offset": "-07:00",
-    "offset_minutes": -420,
-    "dst": false
+    "name": "Mexican Pacific Standard Time"
   },
   {
     "timezone": "America/Indiana/Knox",
-    "name": "Central Time",
-    "abbreviation": "CDT",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": true
+    "name": "Central Time"
   },
   {
     "timezone": "America/Indiana/Marengo",
-    "name": "Eastern Time",
-    "abbreviation": "EDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Eastern Time"
   },
   {
     "timezone": "America/Indiana/Petersburg",
-    "name": "Eastern Time",
-    "abbreviation": "EDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Eastern Time"
   },
   {
     "timezone": "America/Indiana/Tell_City",
-    "name": "Central Time",
-    "abbreviation": "CDT",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": true
+    "name": "Central Time"
   },
   {
     "timezone": "America/Indiana/Vevay",
-    "name": "Eastern Time",
-    "abbreviation": "EDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Eastern Time"
   },
   {
     "timezone": "America/Indiana/Vincennes",
-    "name": "Eastern Time",
-    "abbreviation": "EDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Eastern Time"
   },
   {
     "timezone": "America/Indiana/Winamac",
-    "name": "Eastern Time",
-    "abbreviation": "EDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Eastern Time"
   },
   {
     "timezone": "America/Indianapolis",
-    "name": "Eastern Time",
-    "abbreviation": "EDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Eastern Time"
   },
   {
     "timezone": "America/Inuvik",
-    "name": "Mountain Time",
-    "abbreviation": "MDT",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": true
+    "name": "Mountain Time"
   },
   {
     "timezone": "America/Iqaluit",
-    "name": "Eastern Time",
-    "abbreviation": "EDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Eastern Time"
   },
   {
     "timezone": "America/Jamaica",
-    "name": "Eastern Standard Time",
-    "abbreviation": "EST",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": false
+    "name": "Eastern Standard Time"
   },
   {
     "timezone": "America/Jujuy",
-    "name": "Argentina Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Argentina Standard Time"
   },
   {
     "timezone": "America/Juneau",
-    "name": "Alaska Time",
-    "abbreviation": "AKDT",
-    "offset": "-08:00",
-    "offset_minutes": -480,
-    "dst": true
+    "name": "Alaska Time"
   },
   {
     "timezone": "America/Kentucky/Monticello",
-    "name": "Eastern Time",
-    "abbreviation": "EDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Eastern Time"
   },
   {
     "timezone": "America/Kralendijk",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/La_Paz",
-    "name": "Bolivia Time",
-    "abbreviation": "-04",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Bolivia Time"
   },
   {
     "timezone": "America/Lima",
-    "name": "Peru Standard Time",
-    "abbreviation": "-05",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": false
+    "name": "Peru Standard Time"
   },
   {
     "timezone": "America/Los_Angeles",
-    "name": "Pacific Time",
-    "abbreviation": "PDT",
-    "offset": "-07:00",
-    "offset_minutes": -420,
-    "dst": true
+    "name": "Pacific Time"
   },
   {
     "timezone": "America/Louisville",
-    "name": "Eastern Time",
-    "abbreviation": "EDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Eastern Time"
   },
   {
     "timezone": "America/Lower_Princes",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Maceio",
-    "name": "Brasilia Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Brasilia Standard Time"
   },
   {
     "timezone": "America/Managua",
-    "name": "Central Standard Time",
-    "abbreviation": "CST",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": false
+    "name": "Central Standard Time"
   },
   {
     "timezone": "America/Manaus",
-    "name": "Amazon Standard Time",
-    "abbreviation": "-04",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Amazon Standard Time"
   },
   {
     "timezone": "America/Marigot",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Martinique",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Matamoros",
-    "name": "Central Time",
-    "abbreviation": "CDT",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": true
+    "name": "Central Time"
   },
   {
     "timezone": "America/Mazatlan",
-    "name": "Mexican Pacific Standard Time",
-    "abbreviation": "MST",
-    "offset": "-07:00",
-    "offset_minutes": -420,
-    "dst": false
+    "name": "Mexican Pacific Standard Time"
   },
   {
     "timezone": "America/Mendoza",
-    "name": "Argentina Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Argentina Standard Time"
   },
   {
     "timezone": "America/Menominee",
-    "name": "Central Time",
-    "abbreviation": "CDT",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": true
+    "name": "Central Time"
   },
   {
     "timezone": "America/Merida",
-    "name": "Central Standard Time",
-    "abbreviation": "CST",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": false
+    "name": "Central Standard Time"
   },
   {
     "timezone": "America/Metlakatla",
-    "name": "Alaska Time",
-    "abbreviation": "AKDT",
-    "offset": "-08:00",
-    "offset_minutes": -480,
-    "dst": true
+    "name": "Alaska Time"
   },
   {
     "timezone": "America/Mexico_City",
-    "name": "Central Standard Time",
-    "abbreviation": "CST",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": false
+    "name": "Central Standard Time"
   },
   {
     "timezone": "America/Miquelon",
-    "name": "St. Pierre & Miquelon Time",
-    "abbreviation": "-02",
-    "offset": "-02:00",
-    "offset_minutes": -120,
-    "dst": true
+    "name": "St. Pierre & Miquelon Time"
   },
   {
     "timezone": "America/Moncton",
-    "name": "Atlantic Time",
-    "abbreviation": "ADT",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": true
+    "name": "Atlantic Time"
   },
   {
     "timezone": "America/Monterrey",
-    "name": "Central Standard Time",
-    "abbreviation": "CST",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": false
+    "name": "Central Standard Time"
   },
   {
     "timezone": "America/Montevideo",
-    "name": "Uruguay Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Uruguay Standard Time"
   },
   {
     "timezone": "America/Montserrat",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Nassau",
-    "name": "Eastern Time",
-    "abbreviation": "EDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Eastern Time"
   },
   {
     "timezone": "America/New_York",
-    "name": "Eastern Time",
-    "abbreviation": "EDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Eastern Time"
   },
   {
     "timezone": "America/Nome",
-    "name": "Alaska Time",
-    "abbreviation": "AKDT",
-    "offset": "-08:00",
-    "offset_minutes": -480,
-    "dst": true
+    "name": "Alaska Time"
   },
   {
     "timezone": "America/Noronha",
-    "name": "Fernando de Noronha Standard Time",
-    "abbreviation": "-02",
-    "offset": "-02:00",
-    "offset_minutes": -120,
-    "dst": false
+    "name": "Fernando de Noronha Standard Time"
   },
   {
     "timezone": "America/North_Dakota/Beulah",
-    "name": "Central Time",
-    "abbreviation": "CDT",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": true
+    "name": "Central Time"
   },
   {
     "timezone": "America/North_Dakota/Center",
-    "name": "Central Time",
-    "abbreviation": "CDT",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": true
+    "name": "Central Time"
   },
   {
     "timezone": "America/North_Dakota/New_Salem",
-    "name": "Central Time",
-    "abbreviation": "CDT",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": true
+    "name": "Central Time"
   },
   {
     "timezone": "America/Ojinaga",
-    "name": "Central Time",
-    "abbreviation": "CDT",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": true
+    "name": "Central Time"
   },
   {
     "timezone": "America/Panama",
-    "name": "Eastern Standard Time",
-    "abbreviation": "EST",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": false
+    "name": "Eastern Standard Time"
   },
   {
     "timezone": "America/Paramaribo",
-    "name": "Suriname Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Suriname Time"
   },
   {
     "timezone": "America/Phoenix",
-    "name": "Mountain Standard Time",
-    "abbreviation": "MST",
-    "offset": "-07:00",
-    "offset_minutes": -420,
-    "dst": false
+    "name": "Mountain Standard Time"
   },
   {
     "timezone": "America/Port_of_Spain",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Port-au-Prince",
-    "name": "Eastern Time",
-    "abbreviation": "EDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Eastern Time"
   },
   {
     "timezone": "America/Porto_Velho",
-    "name": "Amazon Standard Time",
-    "abbreviation": "-04",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Amazon Standard Time"
   },
   {
     "timezone": "America/Puerto_Rico",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Punta_Arenas",
-    "name": "Punta Arenas Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Punta Arenas Time"
   },
   {
     "timezone": "America/Rankin_Inlet",
-    "name": "Central Time",
-    "abbreviation": "CDT",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": true
+    "name": "Central Time"
   },
   {
     "timezone": "America/Recife",
-    "name": "Brasilia Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Brasilia Standard Time"
   },
   {
     "timezone": "America/Regina",
-    "name": "Central Standard Time",
-    "abbreviation": "CST",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": false
+    "name": "Central Standard Time"
   },
   {
     "timezone": "America/Resolute",
-    "name": "Central Time",
-    "abbreviation": "CDT",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": true
+    "name": "Central Time"
   },
   {
     "timezone": "America/Rio_Branco",
-    "name": "Acre Standard Time",
-    "abbreviation": "-05",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": false
+    "name": "Acre Standard Time"
   },
   {
     "timezone": "America/Santarem",
-    "name": "Brasilia Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Brasilia Standard Time"
   },
   {
     "timezone": "America/Santiago",
-    "name": "Chile Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": true
+    "name": "Chile Time"
   },
   {
     "timezone": "America/Santo_Domingo",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Sao_Paulo",
-    "name": "Brasilia Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Brasilia Standard Time"
   },
   {
     "timezone": "America/Scoresbysund",
-    "name": "Greenland Time",
-    "abbreviation": "-01",
-    "offset": "-01:00",
-    "offset_minutes": -60,
-    "dst": true
+    "name": "Greenland Time"
   },
   {
     "timezone": "America/Sitka",
-    "name": "Alaska Time",
-    "abbreviation": "AKDT",
-    "offset": "-08:00",
-    "offset_minutes": -480,
-    "dst": true
+    "name": "Alaska Time"
   },
   {
     "timezone": "America/St_Barthelemy",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/St_Johns",
-    "name": "Newfoundland Time",
-    "abbreviation": "NDT",
-    "offset": "-02:30",
-    "offset_minutes": -150,
-    "dst": true
+    "name": "Newfoundland Time"
   },
   {
     "timezone": "America/St_Kitts",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/St_Lucia",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/St_Thomas",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/St_Vincent",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Swift_Current",
-    "name": "Central Standard Time",
-    "abbreviation": "CST",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": false
+    "name": "Central Standard Time"
   },
   {
     "timezone": "America/Tegucigalpa",
-    "name": "Central Standard Time",
-    "abbreviation": "CST",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": false
+    "name": "Central Standard Time"
   },
   {
     "timezone": "America/Thule",
-    "name": "Atlantic Time",
-    "abbreviation": "ADT",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": true
+    "name": "Atlantic Time"
   },
   {
     "timezone": "America/Tijuana",
-    "name": "Pacific Time",
-    "abbreviation": "PDT",
-    "offset": "-07:00",
-    "offset_minutes": -420,
-    "dst": true
+    "name": "Pacific Time"
   },
   {
     "timezone": "America/Toronto",
-    "name": "Eastern Time",
-    "abbreviation": "EDT",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": true
+    "name": "Eastern Time"
   },
   {
     "timezone": "America/Tortola",
-    "name": "Atlantic Standard Time",
-    "abbreviation": "AST",
-    "offset": "-04:00",
-    "offset_minutes": -240,
-    "dst": false
+    "name": "Atlantic Standard Time"
   },
   {
     "timezone": "America/Vancouver",
-    "name": "Pacific Time",
-    "abbreviation": "PDT",
-    "offset": "-07:00",
-    "offset_minutes": -420,
-    "dst": true
+    "name": "Pacific Time"
   },
   {
     "timezone": "America/Whitehorse",
-    "name": "Yukon Time",
-    "abbreviation": "MST",
-    "offset": "-07:00",
-    "offset_minutes": -420,
-    "dst": false
+    "name": "Yukon Time"
   },
   {
     "timezone": "America/Winnipeg",
-    "name": "Central Time",
-    "abbreviation": "CDT",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": true
+    "name": "Central Time"
   },
   {
     "timezone": "America/Yakutat",
-    "name": "Alaska Time",
-    "abbreviation": "AKDT",
-    "offset": "-08:00",
-    "offset_minutes": -480,
-    "dst": true
+    "name": "Alaska Time"
   },
   {
     "timezone": "Antarctica/Casey",
-    "name": "Australian Western Standard Time",
-    "abbreviation": "+08",
-    "offset": "+08:00",
-    "offset_minutes": 480,
-    "dst": false
+    "name": "Australian Western Standard Time"
   },
   {
     "timezone": "Antarctica/Davis",
-    "name": "Davis Time",
-    "abbreviation": "+07",
-    "offset": "+07:00",
-    "offset_minutes": 420,
-    "dst": false
+    "name": "Davis Time"
   },
   {
     "timezone": "Antarctica/DumontDUrville",
-    "name": "Dumont d’Urville Time",
-    "abbreviation": "+10",
-    "offset": "+10:00",
-    "offset_minutes": 600,
-    "dst": false
+    "name": "Dumont d’Urville Time"
   },
   {
     "timezone": "Antarctica/Macquarie",
-    "name": "Australian Eastern Time",
-    "abbreviation": "AEDT",
-    "offset": "+11:00",
-    "offset_minutes": 660,
-    "dst": true
+    "name": "Australian Eastern Time"
   },
   {
     "timezone": "Antarctica/Mawson",
-    "name": "Mawson Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Mawson Time"
   },
   {
     "timezone": "Antarctica/McMurdo",
-    "name": "New Zealand Time",
-    "abbreviation": "NZDT",
-    "offset": "+13:00",
-    "offset_minutes": 780,
-    "dst": true
+    "name": "New Zealand Time"
   },
   {
     "timezone": "Antarctica/Palmer",
-    "name": "Palmer Land Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Palmer Land Time"
   },
   {
     "timezone": "Antarctica/Rothera",
-    "name": "Rothera Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Rothera Time"
   },
   {
     "timezone": "Antarctica/Syowa",
-    "name": "Syowa Time",
-    "abbreviation": "+03",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "Syowa Time"
   },
   {
     "timezone": "Antarctica/Troll",
-    "name": "Troll Station Time",
-    "abbreviation": "+02",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Troll Station Time"
   },
   {
     "timezone": "Antarctica/Vostok",
-    "name": "Vostok Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Vostok Time"
   },
   {
     "timezone": "Arctic/Longyearbyen",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Asia/Aden",
-    "name": "Arabian Standard Time",
-    "abbreviation": "+03",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "Arabian Standard Time"
   },
   {
     "timezone": "Asia/Almaty",
-    "name": "Kazakhstan Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Kazakhstan Time"
   },
   {
     "timezone": "Asia/Amman",
-    "name": "Jordan Time",
-    "abbreviation": "+03",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "Jordan Time"
   },
   {
     "timezone": "Asia/Anadyr",
-    "name": "Kamchatka Standard Time",
-    "abbreviation": "+12",
-    "offset": "+12:00",
-    "offset_minutes": 720,
-    "dst": false
+    "name": "Kamchatka Standard Time"
   },
   {
     "timezone": "Asia/Aqtau",
-    "name": "Kazakhstan Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Kazakhstan Time"
   },
   {
     "timezone": "Asia/Aqtobe",
-    "name": "Kazakhstan Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Kazakhstan Time"
   },
   {
     "timezone": "Asia/Ashgabat",
-    "name": "Turkmenistan Standard Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Turkmenistan Standard Time"
   },
   {
     "timezone": "Asia/Atyrau",
-    "name": "Kazakhstan Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Kazakhstan Time"
   },
   {
     "timezone": "Asia/Baghdad",
-    "name": "Arabian Standard Time",
-    "abbreviation": "+03",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "Arabian Standard Time"
   },
   {
     "timezone": "Asia/Bahrain",
-    "name": "Arabian Standard Time",
-    "abbreviation": "+03",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "Arabian Standard Time"
   },
   {
     "timezone": "Asia/Baku",
-    "name": "Azerbaijan Standard Time",
-    "abbreviation": "+04",
-    "offset": "+04:00",
-    "offset_minutes": 240,
-    "dst": false
+    "name": "Azerbaijan Standard Time"
   },
   {
     "timezone": "Asia/Bangkok",
-    "name": "Indochina Time",
-    "abbreviation": "+07",
-    "offset": "+07:00",
-    "offset_minutes": 420,
-    "dst": false
+    "name": "Indochina Time"
   },
   {
     "timezone": "Asia/Barnaul",
-    "name": "Krasnoyarsk Standard Time",
-    "abbreviation": "+07",
-    "offset": "+07:00",
-    "offset_minutes": 420,
-    "dst": false
+    "name": "Krasnoyarsk Standard Time"
   },
   {
     "timezone": "Asia/Beirut",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Asia/Bishkek",
-    "name": "Kyrgyzstan Time",
-    "abbreviation": "+06",
-    "offset": "+06:00",
-    "offset_minutes": 360,
-    "dst": false
+    "name": "Kyrgyzstan Time"
   },
   {
     "timezone": "Asia/Brunei",
-    "name": "Brunei Time",
-    "abbreviation": "+08",
-    "offset": "+08:00",
-    "offset_minutes": 480,
-    "dst": false
+    "name": "Brunei Time"
   },
   {
     "timezone": "Asia/Calcutta",
-    "name": "India Standard Time",
-    "abbreviation": "IST",
-    "offset": "+05:30",
-    "offset_minutes": 330,
-    "dst": false
+    "name": "India Standard Time"
   },
   {
     "timezone": "Asia/Chita",
-    "name": "Yakutsk Standard Time",
-    "abbreviation": "+09",
-    "offset": "+09:00",
-    "offset_minutes": 540,
-    "dst": false
+    "name": "Yakutsk Standard Time"
   },
   {
     "timezone": "Asia/Colombo",
-    "name": "India Standard Time",
-    "abbreviation": "+0530",
-    "offset": "+05:30",
-    "offset_minutes": 330,
-    "dst": false
+    "name": "India Standard Time"
   },
   {
     "timezone": "Asia/Damascus",
-    "name": "Syria Time",
-    "abbreviation": "+03",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "Syria Time"
   },
   {
     "timezone": "Asia/Dhaka",
-    "name": "Bangladesh Standard Time",
-    "abbreviation": "+06",
-    "offset": "+06:00",
-    "offset_minutes": 360,
-    "dst": false
+    "name": "Bangladesh Standard Time"
   },
   {
     "timezone": "Asia/Dili",
-    "name": "Timor-Leste Time",
-    "abbreviation": "+09",
-    "offset": "+09:00",
-    "offset_minutes": 540,
-    "dst": false
+    "name": "Timor-Leste Time"
   },
   {
     "timezone": "Asia/Dubai",
-    "name": "Gulf Standard Time",
-    "abbreviation": "+04",
-    "offset": "+04:00",
-    "offset_minutes": 240,
-    "dst": false
+    "name": "Gulf Standard Time"
   },
   {
     "timezone": "Asia/Dushanbe",
-    "name": "Tajikistan Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Tajikistan Time"
   },
   {
     "timezone": "Asia/Famagusta",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Asia/Gaza",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Asia/Hebron",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Asia/Hong_Kong",
-    "name": "Hong Kong Standard Time",
-    "abbreviation": "HKT",
-    "offset": "+08:00",
-    "offset_minutes": 480,
-    "dst": false
+    "name": "Hong Kong Standard Time"
   },
   {
     "timezone": "Asia/Hovd",
-    "name": "Khovd Standard Time",
-    "abbreviation": "+07",
-    "offset": "+07:00",
-    "offset_minutes": 420,
-    "dst": false
+    "name": "Khovd Standard Time"
   },
   {
     "timezone": "Asia/Irkutsk",
-    "name": "Irkutsk Standard Time",
-    "abbreviation": "+08",
-    "offset": "+08:00",
-    "offset_minutes": 480,
-    "dst": false
+    "name": "Irkutsk Standard Time"
   },
   {
     "timezone": "Asia/Jakarta",
-    "name": "Western Indonesia Time",
-    "abbreviation": "WIB",
-    "offset": "+07:00",
-    "offset_minutes": 420,
-    "dst": false
+    "name": "Western Indonesia Time"
   },
   {
     "timezone": "Asia/Jayapura",
-    "name": "Eastern Indonesia Time",
-    "abbreviation": "WIT",
-    "offset": "+09:00",
-    "offset_minutes": 540,
-    "dst": false
+    "name": "Eastern Indonesia Time"
   },
   {
     "timezone": "Asia/Jerusalem",
-    "name": "Israel Time",
-    "abbreviation": "IDT",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Israel Time"
   },
   {
     "timezone": "Asia/Kabul",
-    "name": "Afghanistan Time",
-    "abbreviation": "+0430",
-    "offset": "+04:30",
-    "offset_minutes": 270,
-    "dst": false
+    "name": "Afghanistan Time"
   },
   {
     "timezone": "Asia/Kamchatka",
-    "name": "Kamchatka Standard Time",
-    "abbreviation": "+12",
-    "offset": "+12:00",
-    "offset_minutes": 720,
-    "dst": false
+    "name": "Kamchatka Standard Time"
   },
   {
     "timezone": "Asia/Karachi",
-    "name": "Pakistan Standard Time",
-    "abbreviation": "PKT",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Pakistan Standard Time"
   },
   {
     "timezone": "Asia/Katmandu",
-    "name": "Nepal Time",
-    "abbreviation": "+0545",
-    "offset": "+05:45",
-    "offset_minutes": 345,
-    "dst": false
+    "name": "Nepal Time"
   },
   {
     "timezone": "Asia/Khandyga",
-    "name": "Yakutsk Standard Time",
-    "abbreviation": "+09",
-    "offset": "+09:00",
-    "offset_minutes": 540,
-    "dst": false
+    "name": "Yakutsk Standard Time"
   },
   {
     "timezone": "Asia/Krasnoyarsk",
-    "name": "Krasnoyarsk Standard Time",
-    "abbreviation": "+07",
-    "offset": "+07:00",
-    "offset_minutes": 420,
-    "dst": false
+    "name": "Krasnoyarsk Standard Time"
   },
   {
     "timezone": "Asia/Kuala_Lumpur",
-    "name": "Malaysia Time",
-    "abbreviation": "+08",
-    "offset": "+08:00",
-    "offset_minutes": 480,
-    "dst": false
+    "name": "Malaysia Time"
   },
   {
     "timezone": "Asia/Kuching",
-    "name": "Malaysia Time",
-    "abbreviation": "+08",
-    "offset": "+08:00",
-    "offset_minutes": 480,
-    "dst": false
+    "name": "Malaysia Time"
   },
   {
     "timezone": "Asia/Kuwait",
-    "name": "Arabian Standard Time",
-    "abbreviation": "+03",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "Arabian Standard Time"
   },
   {
     "timezone": "Asia/Macau",
-    "name": "China Standard Time",
-    "abbreviation": "CST",
-    "offset": "+08:00",
-    "offset_minutes": 480,
-    "dst": false
+    "name": "China Standard Time"
   },
   {
     "timezone": "Asia/Magadan",
-    "name": "Magadan Standard Time",
-    "abbreviation": "+11",
-    "offset": "+11:00",
-    "offset_minutes": 660,
-    "dst": false
+    "name": "Magadan Standard Time"
   },
   {
     "timezone": "Asia/Makassar",
-    "name": "Central Indonesia Time",
-    "abbreviation": "WITA",
-    "offset": "+08:00",
-    "offset_minutes": 480,
-    "dst": false
+    "name": "Central Indonesia Time"
   },
   {
     "timezone": "Asia/Manila",
-    "name": "Philippine Standard Time",
-    "abbreviation": "PST",
-    "offset": "+08:00",
-    "offset_minutes": 480,
-    "dst": false
+    "name": "Philippine Standard Time"
   },
   {
     "timezone": "Asia/Muscat",
-    "name": "Gulf Standard Time",
-    "abbreviation": "+04",
-    "offset": "+04:00",
-    "offset_minutes": 240,
-    "dst": false
+    "name": "Gulf Standard Time"
   },
   {
     "timezone": "Asia/Nicosia",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Asia/Novokuznetsk",
-    "name": "Krasnoyarsk Standard Time",
-    "abbreviation": "+07",
-    "offset": "+07:00",
-    "offset_minutes": 420,
-    "dst": false
+    "name": "Krasnoyarsk Standard Time"
   },
   {
     "timezone": "Asia/Novosibirsk",
-    "name": "Krasnoyarsk Standard Time",
-    "abbreviation": "+07",
-    "offset": "+07:00",
-    "offset_minutes": 420,
-    "dst": false
+    "name": "Krasnoyarsk Standard Time"
   },
   {
     "timezone": "Asia/Omsk",
-    "name": "Omsk Standard Time",
-    "abbreviation": "+06",
-    "offset": "+06:00",
-    "offset_minutes": 360,
-    "dst": false
+    "name": "Omsk Standard Time"
   },
   {
     "timezone": "Asia/Oral",
-    "name": "Kazakhstan Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Kazakhstan Time"
   },
   {
     "timezone": "Asia/Phnom_Penh",
-    "name": "Indochina Time",
-    "abbreviation": "+07",
-    "offset": "+07:00",
-    "offset_minutes": 420,
-    "dst": false
+    "name": "Indochina Time"
   },
   {
     "timezone": "Asia/Pontianak",
-    "name": "Western Indonesia Time",
-    "abbreviation": "WIB",
-    "offset": "+07:00",
-    "offset_minutes": 420,
-    "dst": false
+    "name": "Western Indonesia Time"
   },
   {
     "timezone": "Asia/Pyongyang",
-    "name": "Korean Standard Time",
-    "abbreviation": "KST",
-    "offset": "+09:00",
-    "offset_minutes": 540,
-    "dst": false
+    "name": "Korean Standard Time"
   },
   {
     "timezone": "Asia/Qatar",
-    "name": "Arabian Standard Time",
-    "abbreviation": "+03",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "Arabian Standard Time"
   },
   {
     "timezone": "Asia/Qostanay",
-    "name": "Kazakhstan Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Kazakhstan Time"
   },
   {
     "timezone": "Asia/Qyzylorda",
-    "name": "Kazakhstan Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Kazakhstan Time"
   },
   {
     "timezone": "Asia/Rangoon",
-    "name": "Myanmar Time",
-    "abbreviation": "+0630",
-    "offset": "+06:30",
-    "offset_minutes": 390,
-    "dst": false
+    "name": "Myanmar Time"
   },
   {
     "timezone": "Asia/Riyadh",
-    "name": "Arabian Standard Time",
-    "abbreviation": "+03",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "Arabian Standard Time"
   },
   {
     "timezone": "Asia/Saigon",
-    "name": "Indochina Time",
-    "abbreviation": "+07",
-    "offset": "+07:00",
-    "offset_minutes": 420,
-    "dst": false
+    "name": "Indochina Time"
   },
   {
     "timezone": "Asia/Sakhalin",
-    "name": "Magadan Standard Time",
-    "abbreviation": "+11",
-    "offset": "+11:00",
-    "offset_minutes": 660,
-    "dst": false
+    "name": "Magadan Standard Time"
   },
   {
     "timezone": "Asia/Samarkand",
-    "name": "Uzbekistan Standard Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Uzbekistan Standard Time"
   },
   {
     "timezone": "Asia/Seoul",
-    "name": "Korean Standard Time",
-    "abbreviation": "KST",
-    "offset": "+09:00",
-    "offset_minutes": 540,
-    "dst": false
+    "name": "Korean Standard Time"
   },
   {
     "timezone": "Asia/Shanghai",
-    "name": "China Standard Time",
-    "abbreviation": "CST",
-    "offset": "+08:00",
-    "offset_minutes": 480,
-    "dst": false
+    "name": "China Standard Time"
   },
   {
     "timezone": "Asia/Singapore",
-    "name": "Singapore Standard Time",
-    "abbreviation": "+08",
-    "offset": "+08:00",
-    "offset_minutes": 480,
-    "dst": false
+    "name": "Singapore Standard Time"
   },
   {
     "timezone": "Asia/Srednekolymsk",
-    "name": "Magadan Standard Time",
-    "abbreviation": "+11",
-    "offset": "+11:00",
-    "offset_minutes": 660,
-    "dst": false
+    "name": "Magadan Standard Time"
   },
   {
     "timezone": "Asia/Taipei",
-    "name": "Taiwan Standard Time",
-    "abbreviation": "CST",
-    "offset": "+08:00",
-    "offset_minutes": 480,
-    "dst": false
+    "name": "Taiwan Standard Time"
   },
   {
     "timezone": "Asia/Tashkent",
-    "name": "Uzbekistan Standard Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Uzbekistan Standard Time"
   },
   {
     "timezone": "Asia/Tbilisi",
-    "name": "Georgia Standard Time",
-    "abbreviation": "+04",
-    "offset": "+04:00",
-    "offset_minutes": 240,
-    "dst": false
+    "name": "Georgia Standard Time"
   },
   {
     "timezone": "Asia/Tehran",
-    "name": "Iran Standard Time",
-    "abbreviation": "+0330",
-    "offset": "+03:30",
-    "offset_minutes": 210,
-    "dst": false
+    "name": "Iran Standard Time"
   },
   {
     "timezone": "Asia/Thimphu",
-    "name": "Bhutan Time",
-    "abbreviation": "+06",
-    "offset": "+06:00",
-    "offset_minutes": 360,
-    "dst": false
+    "name": "Bhutan Time"
   },
   {
     "timezone": "Asia/Tokyo",
-    "name": "Japan Standard Time",
-    "abbreviation": "JST",
-    "offset": "+09:00",
-    "offset_minutes": 540,
-    "dst": false
+    "name": "Japan Standard Time"
   },
   {
     "timezone": "Asia/Tomsk",
-    "name": "Krasnoyarsk Standard Time",
-    "abbreviation": "+07",
-    "offset": "+07:00",
-    "offset_minutes": 420,
-    "dst": false
+    "name": "Krasnoyarsk Standard Time"
   },
   {
     "timezone": "Asia/Ulaanbaatar",
-    "name": "Ulaanbaatar Standard Time",
-    "abbreviation": "+08",
-    "offset": "+08:00",
-    "offset_minutes": 480,
-    "dst": false
+    "name": "Ulaanbaatar Standard Time"
   },
   {
     "timezone": "Asia/Urumqi",
-    "name": "Ürümqi Time",
-    "abbreviation": "+06",
-    "offset": "+06:00",
-    "offset_minutes": 360,
-    "dst": false
+    "name": "Ürümqi Time"
   },
   {
     "timezone": "Asia/Ust-Nera",
-    "name": "Vladivostok Standard Time",
-    "abbreviation": "+10",
-    "offset": "+10:00",
-    "offset_minutes": 600,
-    "dst": false
+    "name": "Vladivostok Standard Time"
   },
   {
     "timezone": "Asia/Vientiane",
-    "name": "Indochina Time",
-    "abbreviation": "+07",
-    "offset": "+07:00",
-    "offset_minutes": 420,
-    "dst": false
+    "name": "Indochina Time"
   },
   {
     "timezone": "Asia/Vladivostok",
-    "name": "Vladivostok Standard Time",
-    "abbreviation": "+10",
-    "offset": "+10:00",
-    "offset_minutes": 600,
-    "dst": false
+    "name": "Vladivostok Standard Time"
   },
   {
     "timezone": "Asia/Yakutsk",
-    "name": "Yakutsk Standard Time",
-    "abbreviation": "+09",
-    "offset": "+09:00",
-    "offset_minutes": 540,
-    "dst": false
+    "name": "Yakutsk Standard Time"
   },
   {
     "timezone": "Asia/Yekaterinburg",
-    "name": "Yekaterinburg Standard Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Yekaterinburg Standard Time"
   },
   {
     "timezone": "Asia/Yerevan",
-    "name": "Armenia Standard Time",
-    "abbreviation": "+04",
-    "offset": "+04:00",
-    "offset_minutes": 240,
-    "dst": false
+    "name": "Armenia Standard Time"
   },
   {
     "timezone": "Atlantic/Azores",
-    "name": "Azores Time",
-    "abbreviation": "+00",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": true
+    "name": "Azores Time"
   },
   {
     "timezone": "Atlantic/Bermuda",
-    "name": "Atlantic Time",
-    "abbreviation": "ADT",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": true
+    "name": "Atlantic Time"
   },
   {
     "timezone": "Atlantic/Canary",
-    "name": "Western European Time",
-    "abbreviation": "WEST",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": true
+    "name": "Western European Time"
   },
   {
     "timezone": "Atlantic/Cape_Verde",
-    "name": "Cape Verde Standard Time",
-    "abbreviation": "-01",
-    "offset": "-01:00",
-    "offset_minutes": -60,
-    "dst": false
+    "name": "Cape Verde Standard Time"
   },
   {
     "timezone": "Atlantic/Faeroe",
-    "name": "Western European Time",
-    "abbreviation": "WEST",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": true
+    "name": "Western European Time"
   },
   {
     "timezone": "Atlantic/Madeira",
-    "name": "Western European Time",
-    "abbreviation": "WEST",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": true
+    "name": "Western European Time"
   },
   {
     "timezone": "Atlantic/Reykjavik",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "Atlantic/South_Georgia",
-    "name": "South Georgia Time",
-    "abbreviation": "-02",
-    "offset": "-02:00",
-    "offset_minutes": -120,
-    "dst": false
+    "name": "South Georgia Time"
   },
   {
     "timezone": "Atlantic/St_Helena",
-    "name": "Greenwich Mean Time",
-    "abbreviation": "GMT",
-    "offset": "+00:00",
-    "offset_minutes": 0,
-    "dst": false
+    "name": "Greenwich Mean Time"
   },
   {
     "timezone": "Atlantic/Stanley",
-    "name": "Falkland Islands Standard Time",
-    "abbreviation": "-03",
-    "offset": "-03:00",
-    "offset_minutes": -180,
-    "dst": false
+    "name": "Falkland Islands Standard Time"
   },
   {
     "timezone": "Australia/Adelaide",
-    "name": "Australian Central Time",
-    "abbreviation": "ACDT",
-    "offset": "+10:30",
-    "offset_minutes": 630,
-    "dst": true
+    "name": "Australian Central Time"
   },
   {
     "timezone": "Australia/Brisbane",
-    "name": "Australian Eastern Standard Time",
-    "abbreviation": "AEST",
-    "offset": "+10:00",
-    "offset_minutes": 600,
-    "dst": false
+    "name": "Australian Eastern Standard Time"
   },
   {
     "timezone": "Australia/Broken_Hill",
-    "name": "Australian Central Time",
-    "abbreviation": "ACDT",
-    "offset": "+10:30",
-    "offset_minutes": 630,
-    "dst": true
+    "name": "Australian Central Time"
   },
   {
     "timezone": "Australia/Darwin",
-    "name": "Australian Central Standard Time",
-    "abbreviation": "ACST",
-    "offset": "+09:30",
-    "offset_minutes": 570,
-    "dst": false
+    "name": "Australian Central Standard Time"
   },
   {
     "timezone": "Australia/Eucla",
-    "name": "Australian Central Western Standard Time",
-    "abbreviation": "+0845",
-    "offset": "+08:45",
-    "offset_minutes": 525,
-    "dst": false
+    "name": "Australian Central Western Standard Time"
   },
   {
     "timezone": "Australia/Hobart",
-    "name": "Australian Eastern Time",
-    "abbreviation": "AEDT",
-    "offset": "+11:00",
-    "offset_minutes": 660,
-    "dst": true
+    "name": "Australian Eastern Time"
   },
   {
     "timezone": "Australia/Lindeman",
-    "name": "Australian Eastern Standard Time",
-    "abbreviation": "AEST",
-    "offset": "+10:00",
-    "offset_minutes": 600,
-    "dst": false
+    "name": "Australian Eastern Standard Time"
   },
   {
     "timezone": "Australia/Lord_Howe",
-    "name": "Lord Howe Time",
-    "abbreviation": "+11",
-    "offset": "+11:00",
-    "offset_minutes": 660,
-    "dst": true
+    "name": "Lord Howe Time"
   },
   {
     "timezone": "Australia/Melbourne",
-    "name": "Australian Eastern Time",
-    "abbreviation": "AEDT",
-    "offset": "+11:00",
-    "offset_minutes": 660,
-    "dst": true
+    "name": "Australian Eastern Time"
   },
   {
     "timezone": "Australia/Perth",
-    "name": "Australian Western Standard Time",
-    "abbreviation": "AWST",
-    "offset": "+08:00",
-    "offset_minutes": 480,
-    "dst": false
+    "name": "Australian Western Standard Time"
   },
   {
     "timezone": "Australia/Sydney",
-    "name": "Australian Eastern Time",
-    "abbreviation": "AEDT",
-    "offset": "+11:00",
-    "offset_minutes": 660,
-    "dst": true
+    "name": "Australian Eastern Time"
   },
   {
     "timezone": "Europe/Amsterdam",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Andorra",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Astrakhan",
-    "name": "Samara Standard Time",
-    "abbreviation": "+04",
-    "offset": "+04:00",
-    "offset_minutes": 240,
-    "dst": false
+    "name": "Samara Standard Time"
   },
   {
     "timezone": "Europe/Athens",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Europe/Belgrade",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Berlin",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Bratislava",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Brussels",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Bucharest",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Europe/Budapest",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Busingen",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Chisinau",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Europe/Copenhagen",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Dublin",
-    "name": "Ireland Time",
-    "abbreviation": "IST",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": false
+    "name": "Ireland Time"
   },
   {
     "timezone": "Europe/Gibraltar",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Guernsey",
-    "name": "Guernsey Time",
-    "abbreviation": "BST",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": true
+    "name": "Guernsey Time"
   },
   {
     "timezone": "Europe/Helsinki",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Europe/Isle_of_Man",
-    "name": "Isle of Man Time",
-    "abbreviation": "BST",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": true
+    "name": "Isle of Man Time"
   },
   {
     "timezone": "Europe/Istanbul",
-    "name": "Türkiye Standard Time",
-    "abbreviation": "+03",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "Türkiye Standard Time"
   },
   {
     "timezone": "Europe/Jersey",
-    "name": "Jersey Time",
-    "abbreviation": "BST",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": true
+    "name": "Jersey Time"
   },
   {
     "timezone": "Europe/Kaliningrad",
-    "name": "Eastern European Standard Time",
-    "abbreviation": "EET",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": false
+    "name": "Eastern European Standard Time"
   },
   {
     "timezone": "Europe/Kiev",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Europe/Kirov",
-    "name": "Moscow Standard Time",
-    "abbreviation": "MSK",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "Moscow Standard Time"
   },
   {
     "timezone": "Europe/Lisbon",
-    "name": "Western European Time",
-    "abbreviation": "WEST",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": true
+    "name": "Western European Time"
   },
   {
     "timezone": "Europe/Ljubljana",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/London",
-    "name": "United Kingdom Time",
-    "abbreviation": "BST",
-    "offset": "+01:00",
-    "offset_minutes": 60,
-    "dst": true
+    "name": "United Kingdom Time"
   },
   {
     "timezone": "Europe/Luxembourg",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Madrid",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Malta",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Mariehamn",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Europe/Minsk",
-    "name": "Moscow Standard Time",
-    "abbreviation": "+03",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "Moscow Standard Time"
   },
   {
     "timezone": "Europe/Monaco",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Moscow",
-    "name": "Moscow Standard Time",
-    "abbreviation": "MSK",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "Moscow Standard Time"
   },
   {
     "timezone": "Europe/Oslo",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Paris",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Podgorica",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Prague",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Riga",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Europe/Rome",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Samara",
-    "name": "Samara Standard Time",
-    "abbreviation": "+04",
-    "offset": "+04:00",
-    "offset_minutes": 240,
-    "dst": false
+    "name": "Samara Standard Time"
   },
   {
     "timezone": "Europe/San_Marino",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Sarajevo",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Saratov",
-    "name": "Samara Standard Time",
-    "abbreviation": "+04",
-    "offset": "+04:00",
-    "offset_minutes": 240,
-    "dst": false
+    "name": "Samara Standard Time"
   },
   {
     "timezone": "Europe/Simferopol",
-    "name": "Moscow Standard Time",
-    "abbreviation": "MSK",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "Moscow Standard Time"
   },
   {
     "timezone": "Europe/Skopje",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Sofia",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Europe/Stockholm",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Tallinn",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Europe/Tirane",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Ulyanovsk",
-    "name": "Samara Standard Time",
-    "abbreviation": "+04",
-    "offset": "+04:00",
-    "offset_minutes": 240,
-    "dst": false
+    "name": "Samara Standard Time"
   },
   {
     "timezone": "Europe/Vaduz",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Vatican",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Vienna",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Vilnius",
-    "name": "Eastern European Time",
-    "abbreviation": "EEST",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": true
+    "name": "Eastern European Time"
   },
   {
     "timezone": "Europe/Volgograd",
-    "name": "Moscow Standard Time",
-    "abbreviation": "MSK",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "Moscow Standard Time"
   },
   {
     "timezone": "Europe/Warsaw",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Zagreb",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Europe/Zurich",
-    "name": "Central European Time",
-    "abbreviation": "CEST",
-    "offset": "+02:00",
-    "offset_minutes": 120,
-    "dst": true
+    "name": "Central European Time"
   },
   {
     "timezone": "Indian/Antananarivo",
-    "name": "East Africa Time",
-    "abbreviation": "EAT",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "East Africa Time"
   },
   {
     "timezone": "Indian/Chagos",
-    "name": "Indian Ocean Time",
-    "abbreviation": "+06",
-    "offset": "+06:00",
-    "offset_minutes": 360,
-    "dst": false
+    "name": "Indian Ocean Time"
   },
   {
     "timezone": "Indian/Christmas",
-    "name": "Christmas Island Time",
-    "abbreviation": "+07",
-    "offset": "+07:00",
-    "offset_minutes": 420,
-    "dst": false
+    "name": "Christmas Island Time"
   },
   {
     "timezone": "Indian/Cocos",
-    "name": "Cocos Islands Time",
-    "abbreviation": "+0630",
-    "offset": "+06:30",
-    "offset_minutes": 390,
-    "dst": false
+    "name": "Cocos Islands Time"
   },
   {
     "timezone": "Indian/Comoro",
-    "name": "East Africa Time",
-    "abbreviation": "EAT",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "East Africa Time"
   },
   {
     "timezone": "Indian/Kerguelen",
-    "name": "French Southern & Antarctic Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "French Southern & Antarctic Time"
   },
   {
     "timezone": "Indian/Mahe",
-    "name": "Seychelles Time",
-    "abbreviation": "+04",
-    "offset": "+04:00",
-    "offset_minutes": 240,
-    "dst": false
+    "name": "Seychelles Time"
   },
   {
     "timezone": "Indian/Maldives",
-    "name": "Maldives Time",
-    "abbreviation": "+05",
-    "offset": "+05:00",
-    "offset_minutes": 300,
-    "dst": false
+    "name": "Maldives Time"
   },
   {
     "timezone": "Indian/Mauritius",
-    "name": "Mauritius Standard Time",
-    "abbreviation": "+04",
-    "offset": "+04:00",
-    "offset_minutes": 240,
-    "dst": false
+    "name": "Mauritius Standard Time"
   },
   {
     "timezone": "Indian/Mayotte",
-    "name": "East Africa Time",
-    "abbreviation": "EAT",
-    "offset": "+03:00",
-    "offset_minutes": 180,
-    "dst": false
+    "name": "East Africa Time"
   },
   {
     "timezone": "Indian/Reunion",
-    "name": "Réunion Time",
-    "abbreviation": "+04",
-    "offset": "+04:00",
-    "offset_minutes": 240,
-    "dst": false
+    "name": "Réunion Time"
   },
   {
     "timezone": "Pacific/Apia",
-    "name": "Samoa Standard Time",
-    "abbreviation": "+13",
-    "offset": "+13:00",
-    "offset_minutes": 780,
-    "dst": false
+    "name": "Samoa Standard Time"
   },
   {
     "timezone": "Pacific/Auckland",
-    "name": "New Zealand Time",
-    "abbreviation": "NZDT",
-    "offset": "+13:00",
-    "offset_minutes": 780,
-    "dst": true
+    "name": "New Zealand Time"
   },
   {
     "timezone": "Pacific/Bougainville",
-    "name": "Bougainville Time",
-    "abbreviation": "+11",
-    "offset": "+11:00",
-    "offset_minutes": 660,
-    "dst": false
+    "name": "Bougainville Time"
   },
   {
     "timezone": "Pacific/Chatham",
-    "name": "Chatham Time",
-    "abbreviation": "+1345",
-    "offset": "+13:45",
-    "offset_minutes": 825,
-    "dst": true
+    "name": "Chatham Time"
   },
   {
     "timezone": "Pacific/Easter",
-    "name": "Easter Island Time",
-    "abbreviation": "-05",
-    "offset": "-05:00",
-    "offset_minutes": -300,
-    "dst": true
+    "name": "Easter Island Time"
   },
   {
     "timezone": "Pacific/Efate",
-    "name": "Vanuatu Standard Time",
-    "abbreviation": "+11",
-    "offset": "+11:00",
-    "offset_minutes": 660,
-    "dst": false
+    "name": "Vanuatu Standard Time"
   },
   {
     "timezone": "Pacific/Enderbury",
-    "name": "Phoenix Islands Time",
-    "abbreviation": "+13",
-    "offset": "+13:00",
-    "offset_minutes": 780,
-    "dst": false
+    "name": "Phoenix Islands Time"
   },
   {
     "timezone": "Pacific/Fakaofo",
-    "name": "Tokelau Time",
-    "abbreviation": "+13",
-    "offset": "+13:00",
-    "offset_minutes": 780,
-    "dst": false
+    "name": "Tokelau Time"
   },
   {
     "timezone": "Pacific/Fiji",
-    "name": "Fiji Standard Time",
-    "abbreviation": "+12",
-    "offset": "+12:00",
-    "offset_minutes": 720,
-    "dst": false
+    "name": "Fiji Standard Time"
   },
   {
     "timezone": "Pacific/Funafuti",
-    "name": "Tuvalu Time",
-    "abbreviation": "+12",
-    "offset": "+12:00",
-    "offset_minutes": 720,
-    "dst": false
+    "name": "Tuvalu Time"
   },
   {
     "timezone": "Pacific/Galapagos",
-    "name": "Galapagos Time",
-    "abbreviation": "-06",
-    "offset": "-06:00",
-    "offset_minutes": -360,
-    "dst": false
+    "name": "Galapagos Time"
   },
   {
     "timezone": "Pacific/Gambier",
-    "name": "Gambier Time",
-    "abbreviation": "-09",
-    "offset": "-09:00",
-    "offset_minutes": -540,
-    "dst": false
+    "name": "Gambier Time"
   },
   {
     "timezone": "Pacific/Guadalcanal",
-    "name": "Solomon Islands Time",
-    "abbreviation": "+11",
-    "offset": "+11:00",
-    "offset_minutes": 660,
-    "dst": false
+    "name": "Solomon Islands Time"
   },
   {
     "timezone": "Pacific/Guam",
-    "name": "Chamorro Standard Time",
-    "abbreviation": "ChST",
-    "offset": "+10:00",
-    "offset_minutes": 600,
-    "dst": false
+    "name": "Chamorro Standard Time"
   },
   {
     "timezone": "Pacific/Honolulu",
-    "name": "Hawaii-Aleutian Standard Time",
-    "abbreviation": "HST",
-    "offset": "-10:00",
-    "offset_minutes": -600,
-    "dst": false
+    "name": "Hawaii-Aleutian Standard Time"
   },
   {
     "timezone": "Pacific/Kiritimati",
-    "name": "Line Islands Time",
-    "abbreviation": "+14",
-    "offset": "+14:00",
-    "offset_minutes": 840,
-    "dst": false
+    "name": "Line Islands Time"
   },
   {
     "timezone": "Pacific/Kosrae",
-    "name": "Kosrae Time",
-    "abbreviation": "+11",
-    "offset": "+11:00",
-    "offset_minutes": 660,
-    "dst": false
+    "name": "Kosrae Time"
   },
   {
     "timezone": "Pacific/Kwajalein",
-    "name": "Marshall Islands Time",
-    "abbreviation": "+12",
-    "offset": "+12:00",
-    "offset_minutes": 720,
-    "dst": false
+    "name": "Marshall Islands Time"
   },
   {
     "timezone": "Pacific/Majuro",
-    "name": "Marshall Islands Time",
-    "abbreviation": "+12",
-    "offset": "+12:00",
-    "offset_minutes": 720,
-    "dst": false
+    "name": "Marshall Islands Time"
   },
   {
     "timezone": "Pacific/Marquesas",
-    "name": "Marquesas Time",
-    "abbreviation": "-0930",
-    "offset": "-09:30",
-    "offset_minutes": -570,
-    "dst": false
+    "name": "Marquesas Time"
   },
   {
     "timezone": "Pacific/Midway",
-    "name": "American Samoa Standard Time",
-    "abbreviation": "SST",
-    "offset": "-11:00",
-    "offset_minutes": -660,
-    "dst": false
+    "name": "American Samoa Standard Time"
   },
   {
     "timezone": "Pacific/Nauru",
-    "name": "Nauru Time",
-    "abbreviation": "+12",
-    "offset": "+12:00",
-    "offset_minutes": 720,
-    "dst": false
+    "name": "Nauru Time"
   },
   {
     "timezone": "Pacific/Niue",
-    "name": "Niue Time",
-    "abbreviation": "-11",
-    "offset": "-11:00",
-    "offset_minutes": -660,
-    "dst": false
+    "name": "Niue Time"
   },
   {
     "timezone": "Pacific/Norfolk",
-    "name": "Norfolk Island Time",
-    "abbreviation": "+12",
-    "offset": "+12:00",
-    "offset_minutes": 720,
-    "dst": true
+    "name": "Norfolk Island Time"
   },
   {
     "timezone": "Pacific/Noumea",
-    "name": "New Caledonia Standard Time",
-    "abbreviation": "+11",
-    "offset": "+11:00",
-    "offset_minutes": 660,
-    "dst": false
+    "name": "New Caledonia Standard Time"
   },
   {
     "timezone": "Pacific/Pago_Pago",
-    "name": "American Samoa Standard Time",
-    "abbreviation": "SST",
-    "offset": "-11:00",
-    "offset_minutes": -660,
-    "dst": false
+    "name": "American Samoa Standard Time"
   },
   {
     "timezone": "Pacific/Palau",
-    "name": "Palau Time",
-    "abbreviation": "+09",
-    "offset": "+09:00",
-    "offset_minutes": 540,
-    "dst": false
+    "name": "Palau Time"
   },
   {
     "timezone": "Pacific/Pitcairn",
-    "name": "Pitcairn Time",
-    "abbreviation": "-08",
-    "offset": "-08:00",
-    "offset_minutes": -480,
-    "dst": false
+    "name": "Pitcairn Time"
   },
   {
     "timezone": "Pacific/Ponape",
-    "name": "Pohnpei Time",
-    "abbreviation": "+11",
-    "offset": "+11:00",
-    "offset_minutes": 660,
-    "dst": false
+    "name": "Pohnpei Time"
   },
   {
     "timezone": "Pacific/Port_Moresby",
-    "name": "Papua New Guinea Time",
-    "abbreviation": "+10",
-    "offset": "+10:00",
-    "offset_minutes": 600,
-    "dst": false
+    "name": "Papua New Guinea Time"
   },
   {
     "timezone": "Pacific/Rarotonga",
-    "name": "Cook Islands Standard Time",
-    "abbreviation": "-10",
-    "offset": "-10:00",
-    "offset_minutes": -600,
-    "dst": false
+    "name": "Cook Islands Standard Time"
   },
   {
     "timezone": "Pacific/Saipan",
-    "name": "Chamorro Standard Time",
-    "abbreviation": "ChST",
-    "offset": "+10:00",
-    "offset_minutes": 600,
-    "dst": false
+    "name": "Chamorro Standard Time"
   },
   {
     "timezone": "Pacific/Tahiti",
-    "name": "Tahiti Time",
-    "abbreviation": "-10",
-    "offset": "-10:00",
-    "offset_minutes": -600,
-    "dst": false
+    "name": "Tahiti Time"
   },
   {
     "timezone": "Pacific/Tarawa",
-    "name": "Gilbert Islands Time",
-    "abbreviation": "+12",
-    "offset": "+12:00",
-    "offset_minutes": 720,
-    "dst": false
+    "name": "Gilbert Islands Time"
   },
   {
     "timezone": "Pacific/Tongatapu",
-    "name": "Tonga Standard Time",
-    "abbreviation": "+13",
-    "offset": "+13:00",
-    "offset_minutes": 780,
-    "dst": false
+    "name": "Tonga Standard Time"
   },
   {
     "timezone": "Pacific/Truk",
-    "name": "Chuuk Time",
-    "abbreviation": "+10",
-    "offset": "+10:00",
-    "offset_minutes": 600,
-    "dst": false
+    "name": "Chuuk Time"
   },
   {
     "timezone": "Pacific/Wake",
-    "name": "Wake Island Time",
-    "abbreviation": "+12",
-    "offset": "+12:00",
-    "offset_minutes": 720,
-    "dst": false
+    "name": "Wake Island Time"
   },
   {
     "timezone": "Pacific/Wallis",
-    "name": "Wallis & Futuna Time",
-    "abbreviation": "+12",
-    "offset": "+12:00",
-    "offset_minutes": 720,
-    "dst": false
+    "name": "Wallis & Futuna Time"
   }
 ]

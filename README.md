@@ -1,20 +1,21 @@
 # { parseAPI } lists
 
-Flat reference files, regenerated from the live [ParseAPI](https://parseapi.com).
+Flat JSON and CSV files for pickers and offline lookups, generated from the live [ParseAPI](https://parseapi.com). Each list links to a live lookup for when you need more detail.
 
 | List | What | Refreshed |
 |------|------|-----------|
-| [countries](countries/) | ISO 3166 codes, capital, continent, demonym, languages, currency, TLD, calling code, flag, population | monthly |
+| [countries](countries/) | ISO 3166 alpha-2 codes, names, languages, currency, calling code, flag | monthly |
 | [states](states/) | states, provinces, prefectures, and regions for every country | monthly |
-| [counties](counties/) | US counties with FIPS codes and population, UK districts with GSS codes | monthly |
-| [languages](languages/) | ISO 639-1 and 639-3 codes, names, native names, script, direction | monthly |
-| [timezones](timezones/) | every IANA zone: name, abbreviation, offset, DST | monthly |
-| [currencies](currencies/) | ISO 4217 code, numeric, name, symbol, digits, countries | monthly |
+| [counties](counties/) | US counties with FIPS codes, UK districts with GSS codes | monthly |
+| [languages](languages/) | codes, names, and text direction | monthly |
+| [timezones](timezones/) | IANA timezone identifiers and display names | monthly |
+| [currencies](currencies/) | ISO 4217 codes, names, symbols, and decimal digits | monthly |
 | [area-codes](area-codes/) | geographic NANP area codes to state | monthly |
-| [exchange-rates](exchange-rates/) | daily official reference rates, units per 1 EUR | daily |
 
 Every list is `{folder}/{folder}.json` and `{folder}/{folder}.csv`. Raw URLs are stable and hotlinkable.
 
+[EUR exchange rates](exchange-rates/) are available as a snapshot dated December 5, 2026.
+
 Live lookups: [parseapi.com](https://parseapi.com).
 
-License: [CC0](LICENSE).
+Compiled by ParseAPI from public reference sources. [CC0](LICENSE) applies to any rights ParseAPI holds in the seven monthly reference lists. Third-party material remains subject to its source terms.

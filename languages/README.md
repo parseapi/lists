@@ -1,7 +1,7 @@
 # Language codes
 
-Every language with its ISO 639-1 code, ISO 639-3 code, English name, native name, script, text direction, and the countries where it is official. JSON and CSV.
+Language codes, English names, native names, and text direction. JSON and CSV.
 
 Source: ISO 639 and Unicode CLDR reference data. Refreshed monthly.
 
-Generated from GET /language/{code}?deep=true. Live lookups: [parseapi.com/language](https://parseapi.com/language).
+Generated from GET /language/{code}. Use the [Language API](https://parseapi.com/language) to look up a selected language’s writing script or the countries where it is official.

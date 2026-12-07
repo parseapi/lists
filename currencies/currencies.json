@@ -1,1656 +1,938 @@
 [
   {
     "currency": "AED",
-    "numeric": 784,
     "name": "United Arab Emirates Dirham",
     "symbol": "د.إ",
-    "digits": 2,
-    "countries": [
-      "AE"
-    ]
+    "digits": 2
   },
   {
     "currency": "AFN",
-    "numeric": 971,
     "name": "Afghan Afghani",
     "symbol": "؋",
-    "digits": 2,
-    "countries": [
-      "AF"
-    ]
+    "digits": 2
   },
   {
     "currency": "ALL",
-    "numeric": 8,
     "name": "Albanian Lek",
     "symbol": "L",
-    "digits": 2,
-    "countries": [
-      "AL"
-    ]
+    "digits": 2
   },
   {
     "currency": "AMD",
-    "numeric": 51,
     "name": "Armenian Dram",
     "symbol": "֏",
-    "digits": 2,
-    "countries": [
-      "AM"
-    ]
+    "digits": 2
   },
   {
     "currency": "ANG",
-    "numeric": 532,
     "name": "Guilder",
     "symbol": "ƒ",
-    "digits": 2,
-    "countries": [
-      "CW",
-      "SX"
-    ]
+    "digits": 2
   },
   {
     "currency": "AOA",
-    "numeric": 973,
     "name": "Angolan Kwanza",
     "symbol": "Kz",
-    "digits": 2,
-    "countries": [
-      "AO"
-    ]
+    "digits": 2
   },
   {
     "currency": "ARS",
-    "numeric": 32,
     "name": "Argentine Peso",
     "symbol": "$",
-    "digits": 2,
-    "countries": [
-      "AR"
-    ]
+    "digits": 2
   },
   {
     "currency": "AUD",
-    "numeric": 36,
     "name": "Australian Dollar",
     "symbol": "A$",
-    "digits": 2,
-    "countries": [
-      "AU",
-      "CC",
-      "CX",
-      "HM",
-      "KI",
-      "NF",
-      "NR",
-      "TV"
-    ]
+    "digits": 2
   },
   {
     "currency": "AWG",
-    "numeric": 533,
     "name": "Aruban Florin",
     "symbol": "ƒ",
-    "digits": 2,
-    "countries": [
-      "AW"
-    ]
+    "digits": 2
   },
   {
     "currency": "AZN",
-    "numeric": 944,
     "name": "Manat",
     "symbol": "₼",
-    "digits": 2,
-    "countries": [
-      "AZ"
-    ]
+    "digits": 2
   },
   {
     "currency": "BAM",
-    "numeric": 977,
     "name": "Marka",
     "symbol": "KM",
-    "digits": 2,
-    "countries": [
-      "BA"
-    ]
+    "digits": 2
   },
   {
     "currency": "BBD",
-    "numeric": 52,
     "name": "Dollar",
     "symbol": "Bds$",
-    "digits": 2,
-    "countries": [
-      "BB"
-    ]
+    "digits": 2
   },
   {
     "currency": "BDT",
-    "numeric": 50,
     "name": "Bangladeshi Taka",
     "symbol": "৳",
-    "digits": 2,
-    "countries": [
-      "BD"
-    ]
+    "digits": 2
   },
   {
     "currency": "BGN",
-    "numeric": 975,
     "name": "Lev",
     "symbol": "лв",
-    "digits": 2,
-    "countries": [
-      "BG"
-    ]
+    "digits": 2
   },
   {
     "currency": "BHD",
-    "numeric": 48,
     "name": "Bahraini Dinar",
     "symbol": "ب.د",
-    "digits": 3,
-    "countries": [
-      "BH"
-    ]
+    "digits": 3
   },
   {
     "currency": "BIF",
-    "numeric": 108,
     "name": "Franc",
     "symbol": "FBu",
-    "digits": 0,
-    "countries": [
-      "BI"
-    ]
+    "digits": 0
   },
   {
     "currency": "BMD",
-    "numeric": 60,
     "name": "Dollar",
     "symbol": "$",
-    "digits": 2,
-    "countries": [
-      "BM"
-    ]
+    "digits": 2
   },
   {
     "currency": "BND",
-    "numeric": 96,
     "name": "Dollar",
     "symbol": "B$",
-    "digits": 2,
-    "countries": [
-      "BN"
-    ]
+    "digits": 2
   },
   {
     "currency": "BOB",
-    "numeric": 68,
     "name": "Boliviano",
     "symbol": "Bs.",
-    "digits": 2,
-    "countries": [
-      "BO"
-    ]
+    "digits": 2
   },
   {
     "currency": "BRL",
-    "numeric": 986,
     "name": "Brazilian Real",
     "symbol": "R$",
-    "digits": 2,
-    "countries": [
-      "BR"
-    ]
+    "digits": 2
   },
   {
     "currency": "BSD",
-    "numeric": 44,
     "name": "Bahamian Dollar",
     "symbol": "B$",
-    "digits": 2,
-    "countries": [
-      "BS"
-    ]
+    "digits": 2
   },
   {
     "currency": "BTN",
-    "numeric": 64,
     "name": "Ngultrum",
     "symbol": "Nu.",
-    "digits": 2,
-    "countries": [
-      "BT"
-    ]
+    "digits": 2
   },
   {
     "currency": "BWP",
-    "numeric": 72,
     "name": "Botswana Pula",
     "symbol": "P",
-    "digits": 2,
-    "countries": [
-      "BW"
-    ]
+    "digits": 2
   },
   {
     "currency": "BYN",
-    "numeric": 933,
     "name": "Belarusian Ruble",
     "symbol": "Br",
-    "digits": 2,
-    "countries": [
-      "BY"
-    ]
+    "digits": 2
   },
   {
     "currency": "BZD",
-    "numeric": 84,
     "name": "Dollar",
     "symbol": "BZ$",
-    "digits": 2,
-    "countries": [
-      "BZ"
-    ]
+    "digits": 2
   },
   {
     "currency": "CAD",
-    "numeric": 124,
     "name": "Canadian Dollar",
     "symbol": "C$",
-    "digits": 2,
-    "countries": [
-      "CA"
-    ]
+    "digits": 2
   },
   {
     "currency": "CDF",
-    "numeric": 976,
     "name": "Franc",
     "symbol": "FC",
-    "digits": 2,
-    "countries": [
-      "CD"
-    ]
+    "digits": 2
   },
   {
     "currency": "CHF",
-    "numeric": 756,
     "name": "Swiss Franc",
     "symbol": "Fr",
-    "digits": 2,
-    "countries": [
-      "CH",
-      "LI"
-    ]
+    "digits": 2
   },
   {
     "currency": "CLP",
-    "numeric": 152,
     "name": "Chilean Peso",
     "symbol": "$",
-    "digits": 0,
-    "countries": [
-      "CL"
-    ]
+    "digits": 0
   },
   {
     "currency": "CNY",
-    "numeric": 156,
     "name": "Chinese Yuan Renminbi",
     "symbol": "¥",
-    "digits": 2,
-    "countries": [
-      "CN"
-    ]
+    "digits": 2
   },
   {
     "currency": "COP",
-    "numeric": 170,
     "name": "Colombian Peso",
     "symbol": "$",
-    "digits": 2,
-    "countries": [
-      "CO"
-    ]
+    "digits": 2
   },
   {
     "currency": "CRC",
-    "numeric": 188,
     "name": "Colon",
     "symbol": "₡",
-    "digits": 2,
-    "countries": [
-      "CR"
-    ]
+    "digits": 2
   },
   {
     "currency": "CUP",
-    "numeric": 192,
     "name": "Peso",
     "symbol": "$MN",
-    "digits": 2,
-    "countries": [
-      "CU"
-    ]
+    "digits": 2
   },
   {
     "currency": "CVE",
-    "numeric": 132,
     "name": "Escudo",
     "symbol": "Esc",
-    "digits": 2,
-    "countries": [
-      "CV"
-    ]
+    "digits": 2
   },
   {
     "currency": "CZK",
-    "numeric": 203,
     "name": "Koruna",
     "symbol": "Kč",
-    "digits": 2,
-    "countries": [
-      "CZ"
-    ]
+    "digits": 2
   },
   {
     "currency": "DJF",
-    "numeric": 262,
     "name": "Franc",
     "symbol": "Fdj",
-    "digits": 0,
-    "countries": [
-      "DJ"
-    ]
+    "digits": 0
   },
   {
     "currency": "DKK",
-    "numeric": 208,
     "name": "Danish Krone",
     "symbol": "kr",
-    "digits": 2,
-    "countries": [
-      "DK",
-      "FO",
-      "GL"
-    ]
+    "digits": 2
   },
   {
     "currency": "DOP",
-    "numeric": 214,
     "name": "Peso",
     "symbol": "RD$",
-    "digits": 2,
-    "countries": [
-      "DO"
-    ]
+    "digits": 2
   },
   {
     "currency": "DZD",
-    "numeric": 12,
     "name": "Algerian Dinar",
     "symbol": "د.ج",
-    "digits": 2,
-    "countries": [
-      "DZ"
-    ]
+    "digits": 2
   },
   {
     "currency": "EGP",
-    "numeric": 818,
     "name": "Egyptian Pound",
     "symbol": "E£",
-    "digits": 2,
-    "countries": [
-      "EG"
-    ]
+    "digits": 2
   },
   {
     "currency": "ERN",
-    "numeric": 232,
     "name": "Nakfa",
     "symbol": "Nfk",
-    "digits": 2,
-    "countries": [
-      "ER"
-    ]
+    "digits": 2
   },
   {
     "currency": "ETB",
-    "numeric": 230,
     "name": "Birr",
     "symbol": "Br",
-    "digits": 2,
-    "countries": [
-      "ET"
-    ]
+    "digits": 2
   },
   {
     "currency": "EUR",
-    "numeric": 978,
     "name": "Euro",
     "symbol": "€",
-    "digits": 2,
-    "countries": [
-      "AD",
-      "AT",
-      "AX",
-      "BE",
-      "BL",
-      "CY",
-      "DE",
-      "EE",
-      "ES",
-      "FI",
-      "FR",
-      "GF",
-      "GP",
-      "GR",
-      "IE",
-      "IT",
-      "LT",
-      "LU",
-      "LV",
-      "MC",
-      "ME",
-      "MF",
-      "MQ",
-      "MT",
-      "NL",
-      "PM",
-      "PT",
-      "RE",
-      "SI",
-      "SK",
-      "SM",
-      "TF",
-      "VA",
-      "XK",
-      "YT"
-    ]
+    "digits": 2
   },
   {
     "currency": "FJD",
-    "numeric": 242,
     "name": "Dollar",
     "symbol": "$",
-    "digits": 2,
-    "countries": [
-      "FJ"
-    ]
+    "digits": 2
   },
   {
     "currency": "FKP",
-    "numeric": 238,
     "name": "Pound",
     "symbol": "£",
-    "digits": 2,
-    "countries": [
-      "FK"
-    ]
+    "digits": 2
   },
   {
     "currency": "GBP",
-    "numeric": 826,
     "name": "British Pound Sterling",
     "symbol": "£",
-    "digits": 2,
-    "countries": [
-      "GB",
-      "GG",
-      "GS",
-      "IM",
-      "JE"
-    ]
+    "digits": 2
   },
   {
     "currency": "GEL",
-    "numeric": 981,
     "name": "Lari",
     "symbol": "₾",
-    "digits": 2,
-    "countries": [
-      "GE"
-    ]
+    "digits": 2
   },
   {
     "currency": "GHS",
-    "numeric": 936,
     "name": "Ghanaian Cedi",
     "symbol": "₵",
-    "digits": 2,
-    "countries": [
-      "GH"
-    ]
+    "digits": 2
   },
   {
     "currency": "GIP",
-    "numeric": 292,
     "name": "Gibraltar Pound",
     "symbol": "£",
-    "digits": 2,
-    "countries": [
-      "GI"
-    ]
+    "digits": 2
   },
   {
     "currency": "GMD",
-    "numeric": 270,
     "name": "Dalasi",
     "symbol": "D",
-    "digits": 2,
-    "countries": [
-      "GM"
-    ]
+    "digits": 2
   },
   {
     "currency": "GNF",
-    "numeric": 324,
     "name": "Franc",
     "symbol": "FG",
-    "digits": 0,
-    "countries": [
-      "GN"
-    ]
+    "digits": 0
   },
   {
     "currency": "GTQ",
-    "numeric": 320,
     "name": "Quetzal",
     "symbol": "Q",
-    "digits": 2,
-    "countries": [
-      "GT"
-    ]
+    "digits": 2
   },
   {
     "currency": "GYD",
-    "numeric": 328,
     "name": "Dollar",
     "symbol": "G$",
-    "digits": 2,
-    "countries": [
-      "GY"
-    ]
+    "digits": 2
   },
   {
     "currency": "HKD",
-    "numeric": 344,
     "name": "Hong Kong Dollar",
     "symbol": "HK$",
-    "digits": 2,
-    "countries": [
-      "HK"
-    ]
+    "digits": 2
   },
   {
     "currency": "HNL",
-    "numeric": 340,
     "name": "Lempira",
     "symbol": "L",
-    "digits": 2,
-    "countries": [
-      "HN"
-    ]
+    "digits": 2
   },
   {
     "currency": "HRK",
-    "numeric": 191,
     "name": "Kuna",
     "symbol": "kn",
-    "digits": 2,
-    "countries": [
-      "HR"
-    ]
+    "digits": 2
   },
   {
     "currency": "HTG",
-    "numeric": 332,
     "name": "Gourde",
     "symbol": "G",
-    "digits": 2,
-    "countries": [
-      "HT"
-    ]
+    "digits": 2
   },
   {
     "currency": "HUF",
-    "numeric": 348,
     "name": "Forint",
     "symbol": "Ft",
-    "digits": 2,
-    "countries": [
-      "HU"
-    ]
+    "digits": 2
   },
   {
     "currency": "IDR",
-    "numeric": 360,
     "name": "Indonesian Rupiah",
     "symbol": "Rp",
-    "digits": 2,
-    "countries": [
-      "ID"
-    ]
+    "digits": 2
   },
   {
     "currency": "ILS",
-    "numeric": 376,
     "name": "Israeli New Shekel",
     "symbol": "₪",
-    "digits": 2,
-    "countries": [
-      "IL",
-      "PS"
-    ]
+    "digits": 2
   },
   {
     "currency": "INR",
-    "numeric": 356,
     "name": "Indian Rupee",
     "symbol": "₹",
-    "digits": 2,
-    "countries": [
-      "IN"
-    ]
+    "digits": 2
   },
   {
     "currency": "IQD",
-    "numeric": 368,
     "name": "Dinar",
     "symbol": "ع.د",
-    "digits": 3,
-    "countries": [
-      "IQ"
-    ]
+    "digits": 3
   },
   {
     "currency": "IRR",
-    "numeric": 364,
     "name": "Rial",
     "symbol": "﷼",
-    "digits": 2,
-    "countries": [
-      "IR"
-    ]
+    "digits": 2
   },
   {
     "currency": "ISK",
-    "numeric": 352,
     "name": "Krona",
     "symbol": "kr",
-    "digits": 0,
-    "countries": [
-      "IS"
-    ]
+    "digits": 0
   },
   {
     "currency": "JMD",
-    "numeric": 388,
     "name": "Dollar",
     "symbol": "J$",
-    "digits": 2,
-    "countries": [
-      "JM"
-    ]
+    "digits": 2
   },
   {
     "currency": "JOD",
-    "numeric": 400,
     "name": "Jordanian Dinar",
     "symbol": "د.ا",
-    "digits": 3,
-    "countries": [
-      "JO"
-    ]
+    "digits": 3
   },
   {
     "currency": "JPY",
-    "numeric": 392,
     "name": "Japanese Yen",
     "symbol": "¥",
-    "digits": 0,
-    "countries": [
-      "JP"
-    ]
+    "digits": 0
   },
   {
     "currency": "KES",
-    "numeric": 404,
     "name": "Kenyan Shilling",
     "symbol": "KSh",
-    "digits": 2,
-    "countries": [
-      "KE"
-    ]
+    "digits": 2
   },
   {
     "currency": "KGS",
-    "numeric": 417,
     "name": "Som",
     "symbol": "с",
-    "digits": 2,
-    "countries": [
-      "KG"
-    ]
+    "digits": 2
   },
   {
     "currency": "KHR",
-    "numeric": 116,
     "name": "Riels",
     "symbol": "៛",
-    "digits": 2,
-    "countries": [
-      "KH"
-    ]
+    "digits": 2
   },
   {
     "currency": "KMF",
-    "numeric": 174,
     "name": "Franc",
     "symbol": "CF",
-    "digits": 0,
-    "countries": [
-      "KM"
-    ]
+    "digits": 0
   },
   {
     "currency": "KPW",
-    "numeric": 408,
     "name": "Won",
     "symbol": "₩",
-    "digits": 2,
-    "countries": [
-      "KP"
-    ]
+    "digits": 2
   },
   {
     "currency": "KRW",
-    "numeric": 410,
     "name": "South Korean Won",
     "symbol": "₩",
-    "digits": 0,
-    "countries": [
-      "KR"
-    ]
+    "digits": 0
   },
   {
     "currency": "KWD",
-    "numeric": 414,
     "name": "Kuwaiti Dinar",
     "symbol": "د.ك",
-    "digits": 3,
-    "countries": [
-      "KW"
-    ]
+    "digits": 3
   },
   {
     "currency": "KYD",
-    "numeric": 136,
     "name": "Dollar",
     "symbol": "$",
-    "digits": 2,
-    "countries": [
-      "KY"
-    ]
+    "digits": 2
   },
   {
     "currency": "KZT",
-    "numeric": 398,
     "name": "Tenge",
     "symbol": "₸",
-    "digits": 2,
-    "countries": [
-      "KZ"
-    ]
+    "digits": 2
   },
   {
     "currency": "LAK",
-    "numeric": 418,
     "name": "Kip",
     "symbol": "₭",
-    "digits": 2,
-    "countries": [
-      "LA"
-    ]
+    "digits": 2
   },
   {
     "currency": "LBP",
-    "numeric": 422,
     "name": "Lebanese Pound",
     "symbol": "ل.ل",
-    "digits": 2,
-    "countries": [
-      "LB"
-    ]
+    "digits": 2
   },
   {
     "currency": "LKR",
-    "numeric": 144,
     "name": "Sri Lankan Rupee",
     "symbol": "Rs",
-    "digits": 2,
-    "countries": [
-      "LK"
-    ]
+    "digits": 2
   },
   {
     "currency": "LRD",
-    "numeric": 430,
     "name": "Dollar",
     "symbol": "$",
-    "digits": 2,
-    "countries": [
-      "LR"
-    ]
+    "digits": 2
   },
   {
     "currency": "LSL",
-    "numeric": 426,
     "name": "Loti",
     "symbol": "L",
-    "digits": 2,
-    "countries": [
-      "LS"
-    ]
+    "digits": 2
   },
   {
     "currency": "LYD",
-    "numeric": 434,
     "name": "Dinar",
     "symbol": "ل.د",
-    "digits": 3,
-    "countries": [
-      "LY"
-    ]
+    "digits": 3
   },
   {
     "currency": "MAD",
-    "numeric": 504,
     "name": "Moroccan Dirham",
     "symbol": "د.م.",
-    "digits": 2,
-    "countries": [
-      "EH",
-      "MA"
-    ]
+    "digits": 2
   },
   {
     "currency": "MDL",
-    "numeric": 498,
     "name": "Leu",
     "symbol": "L",
-    "digits": 2,
-    "countries": [
-      "MD"
-    ]
+    "digits": 2
   },
   {
     "currency": "MGA",
-    "numeric": 969,
     "name": "Ariary",
     "symbol": "Ar",
-    "digits": 2,
-    "countries": [
-      "MG"
-    ]
+    "digits": 2
   },
   {
     "currency": "MKD",
-    "numeric": 807,
     "name": "Denar",
     "symbol": "ден",
-    "digits": 2,
-    "countries": [
-      "MK"
-    ]
+    "digits": 2
   },
   {
     "currency": "MMK",
-    "numeric": 104,
     "name": "Kyat",
     "symbol": "K",
-    "digits": 2,
-    "countries": [
-      "MM"
-    ]
+    "digits": 2
   },
   {
     "currency": "MNT",
-    "numeric": 496,
     "name": "Tugrik",
     "symbol": "₮",
-    "digits": 2,
-    "countries": [
-      "MN"
-    ]
+    "digits": 2
   },
   {
     "currency": "MOP",
-    "numeric": 446,
     "name": "Pataca",
     "symbol": "MOP$",
-    "digits": 2,
-    "countries": [
-      "MO"
-    ]
+    "digits": 2
   },
   {
     "currency": "MRU",
-    "numeric": 929,
     "name": "Mauritanian Ouguiya",
     "symbol": "UM",
-    "digits": 2,
-    "countries": [
-      "MR"
-    ]
+    "digits": 2
   },
   {
     "currency": "MUR",
-    "numeric": 480,
     "name": "Mauritian Rupee",
     "symbol": "₨",
-    "digits": 2,
-    "countries": [
-      "MU"
-    ]
+    "digits": 2
   },
   {
     "currency": "MVR",
-    "numeric": 462,
     "name": "Rufiyaa",
     "symbol": "Rf",
-    "digits": 2,
-    "countries": [
-      "MV"
-    ]
+    "digits": 2
   },
   {
     "currency": "MWK",
-    "numeric": 454,
     "name": "Kwacha",
     "symbol": "MK",
-    "digits": 2,
-    "countries": [
-      "MW"
-    ]
+    "digits": 2
   },
   {
     "currency": "MXN",
-    "numeric": 484,
     "name": "Mexican Peso",
     "symbol": "$",
-    "digits": 2,
-    "countries": [
-      "MX"
-    ]
+    "digits": 2
   },
   {
     "currency": "MYR",
-    "numeric": 458,
     "name": "Malaysian Ringgit",
     "symbol": "RM",
-    "digits": 2,
-    "countries": [
-      "MY"
-    ]
+    "digits": 2
   },
   {
     "currency": "MZN",
-    "numeric": 943,
     "name": "Metical",
     "symbol": "MT",
-    "digits": 2,
-    "countries": [
-      "MZ"
-    ]
+    "digits": 2
   },
   {
     "currency": "NAD",
-    "numeric": 516,
     "name": "Namibian Dollar",
     "symbol": "$",
-    "digits": 2,
-    "countries": [
-      "NA"
-    ]
+    "digits": 2
   },
   {
     "currency": "NGN",
-    "numeric": 566,
     "name": "Nigerian Naira",
     "symbol": "₦",
-    "digits": 2,
-    "countries": [
-      "NG"
-    ]
+    "digits": 2
   },
   {
     "currency": "NIO",
-    "numeric": 558,
     "name": "Cordoba",
     "symbol": "C$",
-    "digits": 2,
-    "countries": [
-      "NI"
-    ]
+    "digits": 2
   },
   {
     "currency": "NOK",
-    "numeric": 578,
     "name": "Norwegian Krone",
     "symbol": "kr",
-    "digits": 2,
-    "countries": [
-      "BV",
-      "NO",
-      "SJ"
-    ]
+    "digits": 2
   },
   {
     "currency": "NPR",
-    "numeric": 524,
     "name": "Nepalese Rupee",
     "symbol": "₨",
-    "digits": 2,
-    "countries": [
-      "NP"
-    ]
+    "digits": 2
   },
   {
     "currency": "NZD",
-    "numeric": 554,
     "name": "Dollar",
     "symbol": "$",
-    "digits": 2,
-    "countries": [
-      "CK",
-      "NU",
-      "NZ",
-      "PN",
-      "TK"
-    ]
+    "digits": 2
   },
   {
     "currency": "OMR",
-    "numeric": 512,
     "name": "Omani Rial",
     "symbol": "ر.ع.",
-    "digits": 3,
-    "countries": [
-      "OM"
-    ]
+    "digits": 3
   },
   {
     "currency": "PAB",
-    "numeric": 590,
     "name": "Balboa",
     "symbol": "B/.",
-    "digits": 2,
-    "countries": [
-      "PA"
-    ]
+    "digits": 2
   },
   {
     "currency": "PEN",
-    "numeric": 604,
     "name": "Peruvian Sol",
     "symbol": "S/.",
-    "digits": 2,
-    "countries": [
-      "PE"
-    ]
+    "digits": 2
   },
   {
     "currency": "PGK",
-    "numeric": 598,
     "name": "Kina",
     "symbol": "K",
-    "digits": 2,
-    "countries": [
-      "PG"
-    ]
+    "digits": 2
   },
   {
     "currency": "PHP",
-    "numeric": 608,
     "name": "Philippine Peso",
     "symbol": "₱",
-    "digits": 2,
-    "countries": [
-      "PH"
-    ]
+    "digits": 2
   },
   {
     "currency": "PKR",
-    "numeric": 586,
     "name": "Pakistani Rupee",
     "symbol": "₨",
-    "digits": 2,
-    "countries": [
-      "PK"
-    ]
+    "digits": 2
   },
   {
     "currency": "PLN",
-    "numeric": 985,
     "name": "Polish Zloty",
     "symbol": "zł",
-    "digits": 2,
-    "countries": [
-      "PL"
-    ]
+    "digits": 2
   },
   {
     "currency": "PYG",
-    "numeric": 600,
     "name": "Guarani",
     "symbol": "₲",
-    "digits": 0,
-    "countries": [
-      "PY"
-    ]
+    "digits": 0
   },
   {
     "currency": "QAR",
-    "numeric": 634,
     "name": "Qatari Riyal",
     "symbol": "﷼",
-    "digits": 2,
-    "countries": [
-      "QA"
-    ]
+    "digits": 2
   },
   {
     "currency": "RON",
-    "numeric": 946,
     "name": "Leu",
     "symbol": "lei",
-    "digits": 2,
-    "countries": [
-      "RO"
-    ]
+    "digits": 2
   },
   {
     "currency": "RSD",
-    "numeric": 941,
     "name": "Serbian Dinar",
     "symbol": "дин",
-    "digits": 2,
-    "countries": [
-      "RS"
-    ]
+    "digits": 2
   },
   {
     "currency": "RUB",
-    "numeric": 643,
     "name": "Russian Ruble",
     "symbol": "₽",
-    "digits": 2,
-    "countries": [
-      "RU"
-    ]
+    "digits": 2
   },
   {
     "currency": "RWF",
-    "numeric": 646,
     "name": "Franc",
     "symbol": "RF",
-    "digits": 0,
-    "countries": [
-      "RW"
-    ]
+    "digits": 0
   },
   {
     "currency": "SAR",
-    "numeric": 682,
     "name": "Saudi Riyal",
     "symbol": "﷼",
-    "digits": 2,
-    "countries": [
-      "SA"
-    ]
+    "digits": 2
   },
   {
     "currency": "SBD",
-    "numeric": 90,
     "name": "Dollar",
     "symbol": "SI$",
-    "digits": 2,
-    "countries": [
-      "SB"
-    ]
+    "digits": 2
   },
   {
     "currency": "SCR",
-    "numeric": 690,
     "name": "Rupee",
     "symbol": "₨",
-    "digits": 2,
-    "countries": [
-      "SC"
-    ]
+    "digits": 2
   },
   {
     "currency": "SDG",
-    "numeric": 938,
     "name": "Pound",
     "symbol": "ج.س.",
-    "digits": 2,
-    "countries": [
-      "SD"
-    ]
+    "digits": 2
   },
   {
     "currency": "SEK",
-    "numeric": 752,
     "name": "Swedish Krona",
     "symbol": "kr",
-    "digits": 2,
-    "countries": [
-      "SE"
-    ]
+    "digits": 2
   },
   {
     "currency": "SGD",
-    "numeric": 702,
     "name": "Singapore Dollar",
     "symbol": "S$",
-    "digits": 2,
-    "countries": [
-      "SG"
-    ]
+    "digits": 2
   },
   {
     "currency": "SHP",
-    "numeric": 654,
     "name": "Pound",
     "symbol": "£",
-    "digits": 2,
-    "countries": [
-      "SH"
-    ]
+    "digits": 2
   },
   {
     "currency": "SLL",
-    "numeric": 694,
     "name": "Leone",
     "symbol": "Le",
-    "digits": 2,
-    "countries": [
-      "SL"
-    ]
+    "digits": 2
   },
   {
     "currency": "SNO",
-    "numeric": null,
     "name": "Snow Dollar",
     "symbol": "❄️",
-    "digits": 2,
-    "countries": [
-      "AQ"
-    ]
+    "digits": 2
   },
   {
     "currency": "SOS",
-    "numeric": 706,
     "name": "Shilling",
     "symbol": "Sh",
-    "digits": 2,
-    "countries": [
-      "SO"
-    ]
+    "digits": 2
   },
   {
     "currency": "SRD",
-    "numeric": 968,
     "name": "Dollar",
     "symbol": "SR$",
-    "digits": 2,
-    "countries": [
-      "SR"
-    ]
+    "digits": 2
   },
   {
     "currency": "SSP",
-    "numeric": 728,
     "name": "South Sudanese Pound",
     "symbol": "£",
-    "digits": 2,
-    "countries": [
-      "SS"
-    ]
+    "digits": 2
   },
   {
     "currency": "STN",
-    "numeric": 930,
     "name": "São Tomé and Príncipe Dobra",
     "symbol": "Db",
-    "digits": 2,
-    "countries": [
-      "ST"
-    ]
+    "digits": 2
   },
   {
     "currency": "SYP",
-    "numeric": 760,
     "name": "Syrian Pound",
     "symbol": "£",
-    "digits": 2,
-    "countries": [
-      "SY"
-    ]
+    "digits": 2
   },
   {
     "currency": "SZL",
-    "numeric": 748,
     "name": "Lilangeni",
     "symbol": "E",
-    "digits": 2,
-    "countries": [
-      "SZ"
-    ]
+    "digits": 2
   },
   {
     "currency": "THB",
-    "numeric": 764,
     "name": "Thai Baht",
     "symbol": "฿",
-    "digits": 2,
-    "countries": [
-      "TH"
-    ]
+    "digits": 2
   },
   {
     "currency": "TJS",
-    "numeric": 972,
     "name": "Somoni",
     "symbol": "ЅМ",
-    "digits": 2,
-    "countries": [
-      "TJ"
-    ]
+    "digits": 2
   },
   {
     "currency": "TMT",
-    "numeric": 934,
     "name": "Manat",
     "symbol": "m",
-    "digits": 2,
-    "countries": [
-      "TM"
-    ]
+    "digits": 2
   },
   {
     "currency": "TND",
-    "numeric": 788,
     "name": "Tunisian Dinar",
     "symbol": "د.ت",
-    "digits": 3,
-    "countries": [
-      "TN"
-    ]
+    "digits": 3
   },
   {
     "currency": "TOP",
-    "numeric": 776,
     "name": "Pa'anga",
     "symbol": "T$",
-    "digits": 2,
-    "countries": [
-      "TO"
-    ]
+    "digits": 2
   },
   {
     "currency": "TRY",
-    "numeric": 949,
     "name": "Turkish Lira",
     "symbol": "₺",
-    "digits": 2,
-    "countries": [
-      "TR"
-    ]
+    "digits": 2
   },
   {
     "currency": "TTD",
-    "numeric": 780,
     "name": "Dollar",
     "symbol": "TT$",
-    "digits": 2,
-    "countries": [
-      "TT"
-    ]
+    "digits": 2
   },
   {
     "currency": "TWD",
-    "numeric": 901,
     "name": "Dollar",
     "symbol": "NT$",
-    "digits": 2,
-    "countries": [
-      "TW"
-    ]
+    "digits": 2
   },
   {
     "currency": "TZS",
-    "numeric": 834,
     "name": "Tanzanian Shilling",
     "symbol": "TSh",
-    "digits": 2,
-    "countries": [
-      "TZ"
-    ]
+    "digits": 2
   },
   {
     "currency": "UAH",
-    "numeric": 980,
     "name": "Hryvnia",
     "symbol": "₴",
-    "digits": 2,
-    "countries": [
-      "UA"
-    ]
+    "digits": 2
   },
   {
     "currency": "UGX",
-    "numeric": 800,
     "name": "Shilling",
     "symbol": "USh",
-    "digits": 0,
-    "countries": [
-      "UG"
-    ]
+    "digits": 0
   },
   {
     "currency": "USD",
-    "numeric": 840,
     "name": "United States Dollar",
     "symbol": "$",
-    "digits": 2,
-    "countries": [
-      "AS",
-      "BQ",
-      "EC",
-      "FM",
-      "GU",
-      "IO",
-      "MH",
-      "MP",
-      "PR",
-      "PW",
-      "SV",
-      "TC",
-      "TL",
-      "UM",
-      "US",
-      "VG",
-      "VI"
-    ]
+    "digits": 2
   },
   {
     "currency": "UYU",
-    "numeric": 858,
     "name": "Peso",
     "symbol": "$U",
-    "digits": 2,
-    "countries": [
-      "UY"
-    ]
+    "digits": 2
   },
   {
     "currency": "UZS",
-    "numeric": 860,
     "name": "Som",
     "symbol": "сўм",
-    "digits": 2,
-    "countries": [
-      "UZ"
-    ]
+    "digits": 2
   },
   {
     "currency": "VEF",
-    "numeric": 937,
     "name": "Bolivar",
     "symbol": "Bs",
-    "digits": 2,
-    "countries": [
-      "VE"
-    ]
+    "digits": 2
   },
   {
     "currency": "VND",
-    "numeric": 704,
     "name": "Vietnamese Dong",
     "symbol": "₫",
-    "digits": 0,
-    "countries": [
-      "VN"
-    ]
+    "digits": 0
   },
   {
     "currency": "VUV",
-    "numeric": 548,
     "name": "Vatu",
     "symbol": "VT",
-    "digits": 0,
-    "countries": [
-      "VU"
-    ]
+    "digits": 0
   },
   {
     "currency": "WST",
-    "numeric": 882,
     "name": "Tala",
     "symbol": "T",
-    "digits": 2,
-    "countries": [
-      "WS"
-    ]
+    "digits": 2
   },
   {
     "currency": "XAF",
-    "numeric": 950,
     "name": "Franc",
     "symbol": "FCFA",
-    "digits": 0,
-    "countries": [
-      "CF",
-      "CG",
-      "CM",
-      "GA",
-      "GQ",
-      "TD"
-    ]
+    "digits": 0
   },
   {
     "currency": "XCD",
-    "numeric": 951,
     "name": "East Caribbean Dollar",
     "symbol": "EC$",
-    "digits": 2,
-    "countries": [
-      "AG",
-      "AI",
-      "DM",
-      "GD",
-      "KN",
-      "LC",
-      "MS",
-      "VC"
-    ]
+    "digits": 2
   },
   {
     "currency": "XOF",
-    "numeric": 952,
     "name": "Franc",
     "symbol": "CFA",
-    "digits": 0,
-    "countries": [
-      "BF",
-      "BJ",
-      "CI",
-      "GW",
-      "ML",
-      "NE",
-      "SN",
-      "TG"
-    ]
+    "digits": 0
   },
   {
     "currency": "XPF",
-    "numeric": 953,
     "name": "Franc",
     "symbol": "₣",
-    "digits": 0,
-    "countries": [
-      "NC",
-      "PF",
-      "WF"
-    ]
+    "digits": 0
   },
   {
     "currency": "YER",
-    "numeric": 886,
     "name": "Yemeni Rial",
     "symbol": "﷼",
-    "digits": 2,
-    "countries": [
-      "YE"
-    ]
+    "digits": 2
   },
   {
     "currency": "ZAR",
-    "numeric": 710,
     "name": "South African Rand",
     "symbol": "R",
-    "digits": 2,
-    "countries": [
-      "ZA"
-    ]
+    "digits": 2
   },
   {
     "currency": "ZMW",
-    "numeric": 967,
     "name": "Zambian Kwacha",
     "symbol": "ZK",
-    "digits": 2,
-    "countries": [
-      "ZM"
-    ]
+    "digits": 2
   },
   {
     "currency": "ZWL",
-    "numeric": 932,
     "name": "Zimbabwean Dollar",
     "symbol": "$",
-    "digits": 2,
-    "countries": [
-      "ZW"
-    ]
+    "digits": 2
   }
 ]
