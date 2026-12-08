@@ -14,8 +14,6 @@ Flat JSON and CSV files for pickers and offline lookups, generated from the live
 
 Every list is `{folder}/{folder}.json` and `{folder}/{folder}.csv`. Raw URLs are stable and hotlinkable.
 
-[EUR exchange rates](exchange-rates/) are available as a snapshot dated December 5, 2026.
-
 Live lookups: [parseapi.com](https://parseapi.com).
 
 Compiled by ParseAPI from public reference sources. [CC0](LICENSE) applies to any rights ParseAPI holds in the seven monthly reference lists. Third-party material remains subject to its source terms.
