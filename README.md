@@ -1,4 +1,4 @@
-# { parseAPI } lists
+# ParseAPI Lists
 
 Flat JSON and CSV files for pickers and offline lookups, generated from the live [ParseAPI](https://parseapi.com). Each list links to a live lookup for when you need more detail.
 
